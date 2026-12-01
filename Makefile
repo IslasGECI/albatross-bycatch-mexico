@@ -143,13 +143,13 @@ reports/obsolete_results.docx reports/obsolete_results.pdf: \
 
 reports/presentation.md: \
 	data/processed/first_paper_values.json \
-	papers/presentation/presentation.mustache.md
+	presentations/presentation.mustache.md
 	$(checkDirectories)
-	mustache data/processed/first_paper_values.json papers/presentation/presentation.mustache.md > $@
+	mustache data/processed/first_paper_values.json presentations/presentation.mustache.md > $@
 
 reports/presentation.pdf: \
 	data/processed/first_paper_values.json \
-	papers/presentation/metadata.yaml \
+	presentations/metadata.yaml \
 	reports/figures/combined_fishing_distribution_map.png \
 	reports/figures/gfw_longline_hotspot_binary_map_all.png \
 	reports/figures/gfw_longline_hotspot_map_all.png \
@@ -178,7 +178,7 @@ reports/presentation.pdf: \
 	reports/figures/vms_trawler_n_points_map.png \
 	reports/presentation.md
 	$(checkDirectories)
-	pandoc --to=beamer --metadata-file=papers/presentation/metadata.yaml --output=$@ reports/presentation.md
+	pandoc --to=beamer --metadata-file=presentations/metadata.yaml --output=$@ reports/presentation.md
 
 reports/figures/mexico_eez.png: data/external/Exclusive_economic_zone_Mexico.shp
 	$(checkDirectories)

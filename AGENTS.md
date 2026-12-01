@@ -2,7 +2,7 @@
 
 ## Public Interface
 
-The public interface is the `make` targets a `papers/` file references; one no paper mentions is not an element. Papers reference figures, not report PDFs, so the PDF targets are not elements. `DOCS.md` lists the elements, `CHANGELOG.md` their changes; the PNG paths under `papers/` must match the `###` headings in `DOCS.md`.
+The public interface is the `make` targets that a `papers/` or `presentations/` file references; one that no paper or deck mentions is not an element. Papers and the deck reference figures, not report PDFs, so the PDF targets are not elements. `DOCS.md` lists the elements, `CHANGELOG.md` their changes; the PNG paths under `papers/` and `presentations/` must match the `###` headings in `DOCS.md`.
 
 ## Environment Setup & Operations
 
@@ -15,6 +15,7 @@ The public interface is the `make` targets a `papers/` file references; one no p
 make reports/first_paper.pdf
 make reports/second_paper.pdf
 make reports/obsolete_results.pdf
+make reports/presentation.pdf
 make restore
 make format
 docker exec albatross-bycatch-mexico_dev make <target>
@@ -27,7 +28,7 @@ docker exec albatross-bycatch-mexico_dev src/check_manuscript_style.sh '<glob>'
 ### Make Dependency Gotchas
 - **`.PHONY`**: list every phony target as a prerequisite of `.PHONY`; a target left out can be mistaken for an up-to-date file.
 - Glob-concatenating rules need the real files via `$(wildcard ...)`.
-- **PNG registration**: every PNG target must be referenced by some `papers/**/*.md`, and every referenced PNG must be a prerequisite of its `reports/*_paper.pdf` target.
+- **PNG registration**: every PNG target must be referenced by some `papers/**/*.md` or `presentations/*.md`, and every referenced PNG must be a prerequisite of its `reports/*.pdf` target.
 - `papers/first-paper/first_paper.mustache` and `reports/*.md` are generated; never edit them.
 
 ## Data Lifecycle
@@ -84,6 +85,13 @@ Every `src/` script opens with a Spanish, imperative header: title, context, des
 - **Core area**: the Methods defines it once as the foraging component united with the 60 km disk; the Introduction names it, the Results uses it.
 - **Foraging component**: the cells where individual 50% UDs overlap enough to reach 10% of the population; full phrase until a sentence exceeds 25 words, then the term; never a KBA.
 
+### Presentation (`presentations/`)
+- **Source**: `presentations/presentation.mustache.md` holds every slide in one file, and `presentations/metadata.yaml` sets the title, language, aspect ratio, and theme; there is no numbered-section split and no concatenation step.
+- **Render**: `make reports/presentation.pdf` runs mustache and then pandoc to beamer with the metropolis theme, 16:9, a progress bar, and no section pages; the deck is part of `make all`.
+- **Numbers**: `{{ key }}` resolves from `data/processed/first_paper_values.json`; a number with no artifact stays literal until `src/create_first_paper_values.R` produces it.
+- **Slides**: text stays verbatim from the committee deck; figures come from `reports/figures/` only; a result produced outside this repository renders as a visible Pendiente box instead of an imported image.
+- **Titles**: a slide that was only a figure carries a short Spanish title written for the deck.
+
 ## Validation & Testing
 
 ### Quality Assurance
@@ -98,4 +106,4 @@ Every `src/` script opens with a Spanish, imperative header: title, context, des
 
 ## Documentation Map
 
-`README.md` serves end users; `AGENTS.md` developers; `DOCS.md` the interface; `CHANGELOG.md` its changes; `TODO.md` the backlog, with non-manuscript work under `# Not visible in the papers`. Every item carries a `Test:` line that fails while it is open, and names files, not line numbers.
+`README.md` serves end users; `AGENTS.md` developers; `DOCS.md` the interface; `CHANGELOG.md` its changes; `TODO.md` the backlog, with non-manuscript work under `# Not visible in the papers` and deck work under `# Presentation`. Every item carries a `Test:` line that fails while it is open, and names files, not line numbers.
