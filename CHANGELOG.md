@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `reports/presentation.pdf` — committee progress deck built from `papers/presentation/presentation.mustache.md` with pandoc and beamer (metropolis)
+- `reports/figures/kba_and_gfw_apparent_fishing_effort_hotspot_map.png` and `reports/figures/kba_and_vms_union_hotspot_map.png` — documented as elements because the presentation references them
+
 ### Changed
 
 - `reports/figures/gps_albatross_50_percent_potential_kba_ars_all_with_mpa.png` — described as the foraging component instead of a KBA contour

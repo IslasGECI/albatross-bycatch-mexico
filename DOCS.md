@@ -92,6 +92,12 @@ Raw GPS points for San Benedicto Island.
 
 - Notes: Produced by `geci-plot-cli plot-geographic-points`.
 
+### reports/figures/kba_and_gfw_apparent_fishing_effort_hotspot_map.png
+
+KBA with the GFW apparent fishing effort hot-spot overlay.
+
+- Notes: Produced by `src/plot_kba_and_gfw_apparent_fishing_effort_hotspot.R`.
+
 ### reports/figures/kba_and_gfw_longline_hotspot_map.png
 
 KBA with the GFW longline hot-spot overlay.
@@ -133,6 +139,12 @@ KBA with the VMS purse-seine hot-spot overlay.
 KBA with the VMS trawler hot-spot overlay.
 
 - Notes: Produced by `src/plot_kba_and_vms_by_gear_hotspot.R trawler`.
+
+### reports/figures/kba_and_vms_union_hotspot_map.png
+
+KBA with the VMS longline plus trawler hot-spot overlay.
+
+- Notes: Produced by `src/plot_kba_and_vms_by_gear_hotspot.R union`.
 
 ### reports/figures/longline_events_map.png
 

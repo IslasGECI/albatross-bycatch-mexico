@@ -25,6 +25,13 @@
 
 - (Empty: no tasks yet)
 
+# Presentation
+
+- [ ] Key the survey numbers to an artifact — `papers/presentation/presentation.mustache.md`.
+  Test: Grep `presentation.mustache.md` for `272 encuestas`, `5% redes`, `5% redes industriales`, `0% palangre` and find none.
+- [ ] Key the activity numbers to an artifact — `papers/presentation/presentation.mustache.md`.
+  Test: Grep `presentation.mustache.md` for `6 dependencias` and `17 personas` and find none.
+
 # Not visible in the papers
 
 ## Style guide

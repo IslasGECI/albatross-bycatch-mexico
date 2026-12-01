@@ -3,6 +3,7 @@ all: \
 	reports/first_paper.docx \
 	reports/first_paper.pdf \
 	reports/obsolete_results.pdf \
+	reports/presentation.pdf \
 	reports/second_paper.docx \
 	reports/second_paper.pdf
 
@@ -139,6 +140,45 @@ reports/obsolete_results.docx reports/obsolete_results.pdf: \
 	reports/figures/gfw_fishing_effort_pacific_map.png
 	$(checkDirectories)
 	pandoc --metadata-file=papers/obsolete-results/00_metadata.yaml --output=$@ papers/obsolete-results/obsolete-results.md
+
+reports/presentation.md: \
+	data/processed/first_paper_values.json \
+	papers/presentation/presentation.mustache.md
+	$(checkDirectories)
+	mustache data/processed/first_paper_values.json papers/presentation/presentation.mustache.md > $@
+
+reports/presentation.pdf: \
+	data/processed/first_paper_values.json \
+	papers/presentation/metadata.yaml \
+	reports/figures/combined_fishing_distribution_map.png \
+	reports/figures/gfw_longline_hotspot_binary_map_all.png \
+	reports/figures/gfw_longline_hotspot_map_all.png \
+	reports/figures/gps_albatross_50_percent_individual_kde_ars_all.png \
+	reports/figures/gps_albatross_50_percent_potential_kba_ars_all_with_mpa.png \
+	reports/figures/gps_albatross_50_percent_potential_kba_ars_guadalupe_with_mpa.png \
+	reports/figures/gps_albatross_50_percent_representative_assessment_ars_all.png \
+	reports/figures/kba_and_gfw_apparent_fishing_effort_hotspot_map.png \
+	reports/figures/kba_and_gfw_longline_hotspot_map.png \
+	reports/figures/kba_and_radar_signal_hotspot_map.png \
+	reports/figures/kba_and_vms_longline_hotspot_map.png \
+	reports/figures/kba_and_vms_trawler_hotspot_map.png \
+	reports/figures/kba_and_vms_union_hotspot_map.png \
+	reports/figures/longline_events_map.png \
+	reports/figures/mexico_eez_bounding_box_zoom_out.png \
+	reports/figures/radar_signal_geographic_points_albatross_guadalupe.png \
+	reports/figures/radar_signal_geographic_points_in_eez.png \
+	reports/figures/ud_in_grid_map.png \
+	reports/figures/ud_vms_all_gear_classification_map.png \
+	reports/figures/ud_vms_all_gear_udoi_map.png \
+	reports/figures/ud_vms_longline_udoi_map.png \
+	reports/figures/ud_vms_trawler_udoi_map.png \
+	reports/figures/vms_hotspot_binary_map.png \
+	reports/figures/vms_hotspot_map.png \
+	reports/figures/vms_longline_n_points_map.png \
+	reports/figures/vms_trawler_n_points_map.png \
+	reports/presentation.md
+	$(checkDirectories)
+	pandoc --to=beamer --metadata-file=papers/presentation/metadata.yaml --output=$@ reports/presentation.md
 
 reports/figures/mexico_eez.png: data/external/Exclusive_economic_zone_Mexico.shp
 	$(checkDirectories)

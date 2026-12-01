@@ -1,0 +1,14 @@
+---
+title: 'Interacción entre el albatros de Laysan y las actividades de pesca comercial en el Pacífico mexicano'
+subtitle: 'Avances del semestre 2026-2'
+author: 'Evaristo Rojas Mayoral'
+date: '3 de diciembre de 2026'
+lang: es
+aspectratio: 169
+theme: metropolis
+themeoptions:
+  - progressbar=frametitle
+  - sectionpage=none
+header-includes: |
+  \usepackage{tcolorbox}
+---
