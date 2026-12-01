@@ -9,6 +9,10 @@ theme: metropolis
 themeoptions:
   - progressbar=frametitle
   - sectionpage=none
+# Beamer's default font theme sets sans math; keep the equations serif.
+# Spanish babel typesets min and max with accents; keep the operators plain.
 header-includes: |
   \usepackage{tcolorbox}
+  \usefonttheme[onlymath]{serif}
+  \unaccentedoperators
 ---
