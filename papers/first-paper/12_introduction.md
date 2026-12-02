@@ -44,7 +44,6 @@ Guadalupe Island is part of the Guadalupe Island Biosphere Reserve, while Clario
 While no fisheries are allowed within the latter, the waters within the former MPA are subject to commercial fishing.
 The fishing on Guadalupe Island is restricted to artisanal low impact fishing for abalone (_Haliotis_ spp.) using hookah diving and lobster (_Panulirus interruptus_) trapping.
 To our knowledge, no negative interaction has been reported between Guadalupe Island artisanal fishing and seabirds, although such bycatch is often unreported [@pott2017information; @pereira2025seasonal].
-[[ R56 — "In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto" — Este párrafo va mejor aquí por que siguiendo la estructura del reloj de arena es algo ya mucho más específico, en este  párrafo ya hablamos de tu área de estudio, mientras que los dos párrafos anteriores siguen siendo sobre la especie y el marcaje acústico. ]]
 
 While these protected areas in the Mexican Pacific offer relevant protection to breeding Laysan albatross, they were not delineated based on seabird tracking data [@mendez2022population].
 Ideally, marine protected areas should incorporate information on the level of protection they offer to the overall cycle of species of interest.
