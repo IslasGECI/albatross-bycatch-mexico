@@ -92,6 +92,12 @@ Raw GPS points for San Benedicto Island.
 
 - Notes: Produced by `geci-plot-cli plot-geographic-points`.
 
+### reports/figures/illustration_longline_bycatch.png
+
+Line-art longline bycatch scene that backs the deck's bycatch slide.
+
+- Notes: Rasterized from `presentations/images/longline-bycatch.svg`.
+
 ### reports/figures/kba_and_gfw_apparent_fishing_effort_hotspot_map.png
 
 KBA with the GFW apparent fishing effort hot-spot overlay.

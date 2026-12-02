@@ -157,6 +157,7 @@ reports/presentation.pdf: \
 	reports/figures/gps_albatross_50_percent_potential_kba_ars_all_with_mpa.png \
 	reports/figures/gps_albatross_50_percent_potential_kba_ars_guadalupe_with_mpa.png \
 	reports/figures/gps_albatross_50_percent_representative_assessment_ars_all.png \
+	reports/figures/illustration_longline_bycatch.png \
 	reports/figures/kba_and_gfw_apparent_fishing_effort_hotspot_map.png \
 	reports/figures/kba_and_gfw_longline_hotspot_map.png \
 	reports/figures/kba_and_radar_signal_hotspot_map.png \
@@ -1060,6 +1061,10 @@ reports/figures/gfw_fishing_effort_pacific_map.png: \
 	data/external/Exclusive_economic_zone_Mexico.shp
 	$(checkDirectories)
 	Rscript src/plot_gfw_fishing_effort_pacific.R
+
+reports/figures/illustration_longline_bycatch.png: presentations/images/longline-bycatch.svg
+	$(checkDirectories)
+	convert presentations/images/longline-bycatch.svg -resize 2886x $@
 
 reports/figures/longline_events_map.png: data/external/oorg_2025_geci_longline_events_v20260402.csv
 	$(checkDirectories)

@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `reports/presentation.pdf` — committee progress deck built from `presentations/presentation.mustache.md` with pandoc and beamer (metropolis)
 - `reports/figures/kba_and_gfw_apparent_fishing_effort_hotspot_map.png` and `reports/figures/kba_and_vms_union_hotspot_map.png` — documented as elements because the presentation references them
+- `reports/figures/illustration_longline_bycatch.png` — the SVG illustration rasterized for the deck, which cannot embed SVG
 
 ### Changed
 

@@ -1,6 +1,12 @@
 
 ## Captura incidental
 
+```{=latex}
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=south,opacity=0.15] at (current page.south) {\includegraphics[width=\paperwidth]{reports/figures/illustration_longline_bycatch.png}};
+\end{tikzpicture}
+```
+
 - 25% de capturas son incidentales
 - Aves marinas son más amenazadas
 - Albatros por palangre y arrastre
