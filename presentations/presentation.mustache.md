@@ -5,11 +5,17 @@
 \begin{tikzpicture}[remember picture,overlay]
 \node[anchor=south,opacity=0.15] at (current page.south) {\includegraphics[width=\paperwidth]{reports/figures/illustration_longline_bycatch.png}};
 \end{tikzpicture}
+
+\begin{tcolorbox}[left, colback=white, colframe=white, boxrule=0pt, arc=1mm, width=0.5\textwidth, left=3mm, right=3mm, top=3mm, bottom=3mm]
 ```
 
 - 25% de capturas son incidentales
 - Aves marinas son más amenazadas
 - Albatros por palangre y arrastre
+
+```{=latex}
+\end{tcolorbox}
+```
 
 ## Estado del conocimiento
 
