@@ -60,13 +60,6 @@ The medium-sized one is found northwest of Guadalupe Island, and the smallest is
 The primary foraging areas during the incubation period were located within the California Current System.
 A high density of use occurred between San Francisco and Los Angeles.
 During the brooding period, the main area was located to the southeast of the colony.
-This study incorporates and extends the data from @hernandez2019sexual and @castillo2026breeding.
-This study is the first to use {{n_tracking_span_years}} years of tracking data from three colonies to identify the areas important for Laysan albatross in Mexico.
-Furthermore, it is the first to use *track2KBA* [@beal2021track2kba] to identify the Laysan albatross core areas.
-*track2KBA* is a population-level method, developed from individual trajectories and extrapolated to the population scale.
-It is designed for evaluation against quantitative criteria of regional or global significance, such as the Key Biodiversity Areas (KBA) standard [@butchart2026extent].
-This standardized package allows comparisons with other regions or species that custom analyses do not allow.
-[[ R57 — "This study incorporates and extends the data from Hernández Montoya et al. (2019) and Castillo-Guerrero et al. (2026)" — Creo que esto irá mejor en la discusión... ]]
 
 <!-- I_question — Point: We ask where the foraging area lies and how much of it MPAs cover, expecting limited coverage. -->
 We asked two questions: where is the Laysan albatross foraging area in the Mexican Pacific, and what proportion of it falls inside MPAs?
