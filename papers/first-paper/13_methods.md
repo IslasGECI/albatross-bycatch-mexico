@@ -27,7 +27,7 @@ Clarion Island is part of the Revillagigedo Archipelago, located XXX km south of
 Clarion is located 700 km from the Mexican mainland.
 It has an area of 19.8 km$^2$, measuring 8.6 km from the eastern to the western end.
 While considerably smaller, it has the second largest Laysan albatross colony in Mexico.
-On Clarion Island, crows and snakes prey on Laysan albatross eggs and newly hatched chicks.
+On Clarion Island, common raven (_Corvus corax_) and Clarion Island whip snake (_Masticophis anthonyi_) prey on Laysan albatross eggs and newly hatched chicks.
 The colony failed to produce any chicks between 2016 and 2023 [@castillo2026breeding].
 The colony held about 100 breeding individuals in 2021/22 [@castillo2026breeding].
 [[ R49 — "located XXX km south of Guadalupe Island" — el dato quedó como xx km; falta la distancia ]]

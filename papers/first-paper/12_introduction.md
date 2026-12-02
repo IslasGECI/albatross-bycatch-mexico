@@ -17,7 +17,7 @@ This is even more critical for pelagic species, such as albatrosses.
 Given their wide-ranging movements and migratory habits, they receive even less protection through MPAs than coastal species do [@critchley2018marine; @lascelles2012hotspots].
 Protecting habitats near colonies may not safeguard the seabirds most at risk, especially pelagic species whose offshore feeding grounds shift with ocean conditions [@critchley2018marine; @lascelles2012hotspots].
 
-The Laysan albatross is a large seabird with a widespread oceanic distribution.
+The Laysan albatross (_Phoebastria immutabilis_) is a large seabird with a widespread oceanic distribution.
 It remains on the open ocean most of its life, returning to land only to breed [@pitman2004population].
 Albatrosses are renowned for long-distance trips that can span thousands of kilometers [@jouventin1990satellite].
 During the breeding season, Laysan albatross nest on islands where males and females take turns taking care of their nests.
