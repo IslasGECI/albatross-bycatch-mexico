@@ -30,12 +30,11 @@ Such information would help design targeted strategies for this species and othe
 
 <!-- I_why_tracking — Point: Telemetry identifies the areas seabirds use, making protected-area coverage testable. -->
 Identification of critical grounds, such as foraging areas, for seabirds is done by tracking them using satellite telemetry [@lascelles2016applying].
-Examples of simpler satellite tracking on other seabirds first just to ID foraging areas.
+For example, @jouventin1990satellite identified the foraging range and the location of feeding zones of the wandering albatross (_Diomedea exulans_).
+@cuthbert2005sea found the seasonal at-sea distribution and density for Tristan albatross (_Diomedea dabbenena_).
 Satellite telemetry has also helped us to understand ecological processes like competition and partitioning of foraging space.
-For instance, telemetry has revealed how gannets (_Morus spp_.) use and divide the sea for foraging [@gremillet2004offshore; @wakefield2013space].
+For instance, telemetry has revealed how gannets (_Morus capensis_ and _Morus bassanus_) use and divide the sea for foraging [@gremillet2004offshore; @wakefield2013space].
 With the important areas identified, it is possible to compare them against the MPAs, providing a testable evaluation based on tracking data.
-[[ R54 — "Identification of critical grounds" — Me gusta este párrafo, que sea el de telemetría y zonas críticas de forrajeo, pero empecemos por ejemplos más sencillos, que solo busquen esas zonas, el estudio de los "gannets" es más sofisticado, que sea la segunda parte mejor, va? ]]
-[[ R55 — "Examples of simpler satellite tracking on other seabirds first just to ID foraging areas" — citas… ]]
 
 <!-- I_mexican_case — Point: The three Mexican colonies sit in protected areas, and their adjacent waters are fished. -->
 In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto [@pitman2004population].
