@@ -1,4 +1,4 @@
-personal_ws-1.1 en 101 utf-8
+personal_ws-1.1 en 114 utf-8
 accelerometer
 acmos
 adehabitatlt
@@ -13,23 +13,29 @@ axy
 azimuthal
 baja
 basemap
+bassanus
 Beal
 benedicto
 biosecurity
 brito
 bycatch
+capensis
 catlog
 cedros
 conanp
 conapesca
 critchley
 csos
+cuthbert
+dabbenena
 datalogger
 dgvs
+diomedea
 eez
 el
 ensenada
 enso
+exulans
 fieberg
 floatbarrier
 fpt
@@ -42,20 +48,25 @@ gls
 gotu
 gps
 guadalupe
+haliotis
+hotspots
 iattc
 iba
 immutabilis
 interannual
 interpretability
 interruptus
+jouventin
 kba
 kde
 kdes
 kernels
 kernohan
 kochanny
+lascelles
 laysan
 longline
+morus
 mpa
 mpas
 naughton
@@ -65,6 +76,7 @@ niño
 nodo
 of
 overfishing
+panulirus
 peakmethod
 pereira
 perthold
@@ -96,6 +108,7 @@ ud
 udoi
 uds
 vms
+votier
 wakefield
 worton
 xxx
