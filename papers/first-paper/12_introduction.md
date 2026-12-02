@@ -17,14 +17,6 @@ This is even more critical for pelagic species, such as albatrosses.
 Given their wide-ranging movements and migratory habits, they receive even less protection through MPAs than coastal species do [@critchley2018marine; @lascelles2012hotspots].
 Protecting habitats near colonies may not safeguard the seabirds most at risk, especially pelagic species whose offshore feeding grounds shift with ocean conditions [@critchley2018marine; @lascelles2012hotspots].
 
-<!-- I_mexican_case — Point: The three Mexican colonies sit in protected areas, and their adjacent waters are fished. -->
-In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto [@pitman2004population].
-All three islands are within protected areas, and their surrounding waters are MPAs [@castillo2026breeding; @mendez2022population].
-Guadalupe Island is part of the Guadalupe Island Biosphere Reserve, while Clarion and San Benedicto are part of the Revillagigedo National Park [@mendez2022population; @castillo2026breeding].
-While no fisheries are allowed within the latter, the waters within the former MPA are subject to commercial fishing.
-The fishing on Guadalupe Island is restricted to artisanal low impact fishing for abalone (_Haliotis_ spp.) using hookah diving and lobster (_Panulirus interruptus_) trapping.
-To our knowledge, no negative interaction has been reported between Guadalupe Island artisanal fishing and seabirds, although such bycatch is often unreported [@pott2017information; @pereira2025seasonal].
-
 The Laysan albatross is a large seabird with a widespread oceanic distribution.
 It remains on the open ocean most of its life, returning to land only to breed [@pitman2004population].
 Albatrosses are renowned for long-distance trips that can span thousands of kilometers [@jouventin1990satellite].
@@ -37,10 +29,22 @@ Moreover, exploring the overlap of seabirds and marine protected areas would inf
 Such information would help design targeted strategies for this species and other seabirds with similar life cycles.
 
 <!-- I_why_tracking — Point: Telemetry identifies the areas seabirds use, making protected-area coverage testable. -->
-Identification of those critical grounds for seabirds is done by tracking them using satellite telemetry [@lascelles2016applying].
-This identification helps to understand ecological processes such as competition and partitioning of feeding space.
-For instance, telemetry has revealed how gannets use and divide the sea for foraging [@gremillet2004offshore; @wakefield2013space].
+Identification of critical grounds, such as foraging areas, for seabirds is done by tracking them using satellite telemetry [@lascelles2016applying].
+Examples of simpler satellite tracking on other seabirds first just to ID foraging areas.
+Satellite telemetry has also helped us to understand ecological processes like competition and partitioning of foraging space.
+For instance, telemetry has revealed how gannets (_Morus spp_.) use and divide the sea for foraging [@gremillet2004offshore; @wakefield2013space].
 With the important areas identified, it is possible to compare them against the MPAs, providing a testable evaluation based on tracking data.
+[[ R54 — "Identification of critical grounds" — Me gusta este párrafo, que sea el de telemetría y zonas críticas de forrajeo, pero empecemos por ejemplos más sencillos, que solo busquen esas zonas, el estudio de los "gannets" es más sofisticado, que sea la segunda parte mejor, va? ]]
+[[ R55 — "Examples of simpler satellite tracking on other seabirds first just to ID foraging areas" — citas… ]]
+
+<!-- I_mexican_case — Point: The three Mexican colonies sit in protected areas, and their adjacent waters are fished. -->
+In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto [@pitman2004population].
+All three islands are within protected areas, and their surrounding waters are MPAs [@castillo2026breeding; @mendez2022population].
+Guadalupe Island is part of the Guadalupe Island Biosphere Reserve, while Clarion and San Benedicto are part of the Revillagigedo National Park [@mendez2022population; @castillo2026breeding].
+While no fisheries are allowed within the latter, the waters within the former MPA are subject to commercial fishing.
+The fishing on Guadalupe Island is restricted to artisanal low impact fishing for abalone (_Haliotis_ spp.) using hookah diving and lobster (_Panulirus interruptus_) trapping.
+To our knowledge, no negative interaction has been reported between Guadalupe Island artisanal fishing and seabirds, although such bycatch is often unreported [@pott2017information; @pereira2025seasonal].
+[[ R56 — "In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto" — Este párrafo va mejor aquí por que siguiendo la estructura del reloj de arena es algo ya mucho más específico, en este  párrafo ya hablamos de tu área de estudio, mientras que los dos párrafos anteriores siguen siendo sobre la especie y el marcaje acústico. ]]
 
 While these protected areas in the Mexican Pacific offer relevant protection to breeding Laysan albatross, they were not delineated based on seabird tracking data [@mendez2022population].
 Ideally, marine protected areas should incorporate information on the level of protection they offer to the overall cycle of species of interest.
@@ -63,6 +67,7 @@ Furthermore, it is the first to use *track2KBA* [@beal2021track2kba] to identify
 *track2KBA* is a population-level method, developed from individual trajectories and extrapolated to the population scale.
 It is designed for evaluation against quantitative criteria of regional or global significance, such as the Key Biodiversity Areas (KBA) standard [@butchart2026extent].
 This standardized package allows comparisons with other regions or species that custom analyses do not allow.
+[[ R57 — "This study incorporates and extends the data from Hernández Montoya et al. (2019) and Castillo-Guerrero et al. (2026)" — Creo que esto irá mejor en la discusión... ]]
 
 <!-- I_question — Point: We ask where the foraging area lies and how much of it MPAs cover, expecting limited coverage. -->
 We asked two questions: where is the Laysan albatross foraging area in the Mexican Pacific, and what proportion of it falls inside MPAs?
