@@ -531,12 +531,6 @@ reports/figures/kba_and_radar_signal_hotspot_map.png: \
 	$(checkDirectories)
 	Rscript src/plot_kba_and_radar_signal_hotspot.R
 
-data/processed/kba_mpa_intersection_all.gpkg: \
-	data/processed/kba_polygons_all.gpkg \
-	data/processed/mexico_mpa.gpkg
-	$(checkDirectories)
-	Rscript src/export_kba_mpa_intersection.R
-
 data/processed/kba_mpa_intersection_guadalupe.gpkg: \
 	data/processed/kba_polygons_guadalupe.gpkg \
 	data/processed/mexico_mpa.gpkg
