@@ -7,9 +7,7 @@
 The trajectories of Laysan albatross tagged at Guadalupe, Clarion, and San Benedicto islands follow a counterclockwise pattern, beginning and ending at the corresponding colony (Fig. \ref{fig-tracks}).
 For Guadalupe and Clarion Islands, the initial heading is toward the northeast, passing along the coast of Baja California.
 On their return journey, the trajectories move away from the coast toward international waters.
-Before returning to the island, some trajectories reach 165° W.
-[[ R25 — "Before returning to the island, some trajectories reach 165° W" — grupo de islas o lugar de USA o de Canadá frente al cual "pasen" solo para dar idea de lo norteño del desplazamiento ]]
-[[ R26 — "some trajectories reach 165° W" — puede ser interesante mencionar esto también ]]
+Before returning to the island, some trajectories reach 165° W, up to the latitude of Vancouver Island.
 
 The trajectories of individuals from San Benedicto Island approach the coast of Baja California Sur and return to the island without leaving Mexico's EEZ (Fig. \ref{fig-tracks}).
 Since the breeding colonies use different areas of the Mexican Pacific, we determined whether the analyzed sample adequately represents the population.
