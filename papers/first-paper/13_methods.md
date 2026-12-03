@@ -149,7 +149,7 @@ We split all tracks into single trips.
 We removed incomplete trips, which lack a recorded return to the colony, because a truncated path does not capture the full trip [@clay2023adjustment].
 Following @hernandez2019sexual, we removed trips that never reached beyond 60 km of the colony.
 We refer to this as the breeding area, thereafter, representing a disk with a 60-km radius around each colony.
-Trips within this disk are resident trips around the colony, so they do not describe at-sea foraging.
+Trips within the breeding area are resident trips around the colony, so they do not describe at-sea foraging.
 We considered the remaining trips to be foraging trips.
 
 <!-- M_kde — Point: Each individual gets one 50% UD, and each grid cell counts the UDs that cover it. -->
@@ -168,10 +168,9 @@ It indicates whether the areas identified as important for the sample are valid 
 It measures the inclusion of locations from the individuals not in the subsample.
 It also sets the threshold percentage of the population that we use to define the foraging component.
 
-<!-- M_core_area — Point: The foraging component and the 60 km disk together form the core area. -->
+<!-- M_core_area — Point: The foraging component and the breeding area together form the core area. -->
 The foraging component is the cells where the individual 50% UDs overlap enough to reach the threshold set by the representativeness assessment.
 We define the core area as the union of the foraging component and the breeding area, as the combination of these two areas would represent core components in the lifecycle of Laysan albatross.
-[[ R22 — "breeding area" — Creo que en lugar de referirnos a esto como un "disco con un radio de 60 km" hay que ponerle un nombre más atractivo, sugiero "breeding area" para que sea alusivo a lo que ahí ocurre para la especie, así al unirlos entonces tiene sentido que sea una "core area" ]]
 [[ R23 — "the core area as the union of the foraging component and the breeding area" — No entiendo por qué ésta sería la “core area", pensé que la "core area" es la que corresponde al 10% de la UD y que sería solo con base en los viajes, y no necesariamente con el traslape con este disco alrededor de la colonia? Incluso según lo que recuerdo y entiendo del tratamiento de los datos esos 60 km, que corresponden a ese disco de 60 km se eliminaron y no se consideran para el análisis, qué no? ]]
 [[ R24 — "the core area" — Creo que ya entendí, pero entonces falta una definición conceptual de la "core area", no una definición técnica, pues a lo que te refieres es que esta core area incorpora el área de relevancia para la anidación, es decir la colina y su zona inmediata (el disco de 60 km) y la zona de alimentación, lo cual tiene sentido, pero eso no está expresado aquí de manera clara, hay que integrarlo. ]]
 [[ R41 — "We define the core area as the union of the foraging component and the disk with a 60-km radius around each colony" — En los métodos dices: We define the core area as the union of the foraging component and the disk with a 60-km radius around each colony. Pero no entiendo porqué esta sería la “core area", no esta que corresponde al 10% de la UD sería solo con base en los viajes, y no necesariamente con el traslape con este disco alrededor de la colonia? ]]
