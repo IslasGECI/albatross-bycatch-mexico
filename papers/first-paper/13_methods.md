@@ -143,16 +143,6 @@ We followed the track2KBA methodology because it is replicable using a single op
 It is also explicitly designed to identify important sites for biodiversity from tracking data [@beal2021track2kba].
 The full analysis code on Zenodo is available at https://doi.org/10.5281/zenodo.23485336.
 
-<!-- M_overview — Point: The workflow turns records into a core area, step by step. -->
-We combined the GPS records and split them into individual trips.
-We removed incomplete trips and trips that never reached beyond 60 km of the colony.
-We calculated the kernel density estimates for each individual.
-We assessed the sample representativeness.
-We identified the foraging component used by a threshold percentage of the population.
-We defined the core area.
-Below, we describe these steps in more detail.
-[[ R19 — "We calculated the kernel density estimates for each individual..." — Esto es redundante con lo que se explica a mayor detalle en los párrafos siguientes, solo se menciona cada paso una vez, sino es confuso seguir el orden de acciones que se siguieron. ]]
-
 <!-- M_preparation — Point: Trips that return to the colony and leave the 60 km zone count as foraging. -->
 We transformed the GPS records to bring them into a single database.
 We split all tracks into single trips.
@@ -161,7 +151,6 @@ Following @hernandez2019sexual, we removed trips that never reached beyond 60 km
 We refer to this as the breeding area, thereafter, representing a disk with a 60-km radius around each colony.
 Trips within this disk are resident trips around the colony, so they do not describe at-sea foraging.
 We considered the remaining trips to be foraging trips.
-[[ R20 — "We transformed the GPS records..." — Creo que hay información de este párrafo que está repetida con el anterior, integrar en uno solo por favor ]]
 
 <!-- M_kde — Point: Each individual gets one 50% UD, and each grid cell counts the UDs that cover it. -->
 We pooled the foraging trips per individual to calculate the kernel density estimates (KDEs).
@@ -172,7 +161,6 @@ The 50% utilization distribution (UD) is the region that contains half of the pr
 We calculated one 50% UD for each individual albatross, thus representing the area within which each individual concentrated 50% of its estimated space use [@beal2021track2kba].
 We created a grid of {{n_grid_columns}} × {{n_grid_rows}} cells, each {{cell_side_km}} km per side with an area of {{cell_area_km2}} km$^2$.
 For each cell of the grid, we counted the number of individuals whose 50% UD overlapped, yielding an index of individual-level overlap in use areas.
-[[ R21 — "We pooled the foraging trips per individual..." — Esto también está repetido de arriba... ]]
 
 <!-- M_representativeness — Point: The representativeness assessment tests whether the sample stands for the population. -->
 The representativeness assessment averages the KDEs of a resampled subset of individuals to obtain a UD.
