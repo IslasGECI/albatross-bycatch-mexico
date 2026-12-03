@@ -29,17 +29,16 @@ Bycatch lowers adult survival, a key demographic rate for the breeding populatio
 Japanese and Taiwanese longline bycatch remains largely unknown, which limits the population-level estimate [@birdlife2018phoebastria].
 Assessing bycatch risk of Laysan albatross in foraging areas in Mexico is a next logical step, following the eastern Pacific overlap analysis [@crear2026albatross].
 
-Given the likely high threat Laysan albatross face during their foraging trips to non-protected open ocean areas, alternative conservation options should be explored.
-One option is to incorporate data from other species that use the same core area.
-This broader perspective would help determine which management strategies are appropriate for the core area.
-[[ R39 — "Given the likely high threat..." — Llegamos a esta afirmación de haber construido los párrafos anteriores. ]]
-[[ R40 — "One option is to incorporate data from other species..." — No entiendo con qué finalidad, cuál es el propósito aquí? ]]
-[[ R53 — "One option is to incorporate data from other species..." — Yo sugiero aquí irle dando pie al siguiente capítulo, en donde se aborde el manejo pesquero como estrategia para la conservación de albatros y otras aves marinas, qué dice la literatura al respecto? Citas… ]]
-[[ R46 — "the Discussion" — Un punto clave es que los párrafos tienen que tener mucha más sustancia, no sé si aún los estabas planteando a manera de outline, que creo sobre todo la discusión sí, pero mi punto es que así no pueden quedarse sobre todo para la introducción y discusión. Trabajé bastante para fortalecer varios y hacer sugerencias de hacia dónde se pueden llevar otros para fortalecerlos y creo que la estructura general se puede quedar así, sobre todo la introducción, la discusión se puede fortalecer más conforme se consoliden los que ya están y falta un párrafo de cierre a manera de conclusión o direcciones futuras. ]]
-
 This study incorporates and extends the data from @hernandez2019sexual and @castillo2026breeding.
 This study is the first to use {{n_tracking_span_years}} years of tracking data from three colonies to identify the areas important for Laysan albatross in Mexico.
 Furthermore, it is the first to use *track2KBA* [@beal2021track2kba] to identify the Laysan albatross core areas.
 *track2KBA* is a population-level method, developed from individual trajectories and extrapolated to the population scale.
 It is designed for evaluation against quantitative criteria of regional or global significance, such as the Key Biodiversity Areas (KBA) standard [@butchart2026extent].
 This standardized package allows comparisons with other regions or species that custom analyses do not allow.
+
+Given the likely high threat Laysan albatross face in their unprotected foraging area, conservation needs both area-based and fishery measures.
+MPA expansion can protect part of the foraging area, but it cannot replace bycatch mitigation [@rouyer2026highly].
+Bycatch mitigation can reduce seabird mortality to negligible levels where it is enforced [@anderson2011global].
+Pelagic longline fleets, however, often fall short of best practice, and independent monitoring is still limited [@clay2019comprehensive].
+The same coverage gap likely applies to other pelagic seabirds.
+The conservation question shifts from where to draw MPA boundaries to how the fisheries in those waters are managed.
