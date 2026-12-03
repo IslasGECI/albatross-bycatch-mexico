@@ -2,7 +2,7 @@
 # Supplementary Information
 
 ![ Foraging trips of Laysan Albatross (_Phoebastria immutabilis_) from the Guadalupe, Clarion and San Benedicto colonies (2014–2026).
-Each colored point trail is one of XXX foraging trips, from departure to return, each with a different color.
+Each colored point trail is one of {{n_trips_total}} foraging trips, from departure to return, each with a different color.
 ](reports/figures/gps_albatross_geographic_points_by_trip_all.png)
 
 
