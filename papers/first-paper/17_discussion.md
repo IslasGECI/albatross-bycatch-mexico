@@ -12,10 +12,11 @@ We focus on the breeding season because the population is likely most vulnerable
 In Mexico, the foraging area within the Laysan albatross core area extends beyond the existing MPAs, which are primarily island-anchored.
 This coverage deficit agrees with what has been reported by @critchley2018marine for pelagic species.
 Currently, establishing and enforcing an MPA in offshore waters is hard.
-In the Atlantic, only nine MPAs cover 1.3% of the high seas, even though those waters are as important for highly mobile seabirds [@rouyer2026highly].
-Offshore protection crosses national boundaries and requires coordinated governance, which the BBNJ Agreement and regional conventions can strengthen [@rouyer2026highly].
-The NACES MPA, designated under the OSPAR Convention from tracking data for 21 seabird species, shows that international cooperation can protect a large pelagic area [@rouyer2026highly; @butchart2026extent].
-Even so, MPAs must be large, well managed, well resourced, and well enforced, and they cannot replace bycatch mitigation [@rouyer2026highly].
+Only nine MPAs in the high seas protect 1.3% of the Atlantic, although those waters are as important as national waters for highly mobile seabirds [@rouyer2026highly].
+Offshore protection crosses national boundaries and requires coordinated governance, and clarifying responsibilities among countries and regional conventions would support implementation of the BBNJ Agreement [@rouyer2026highly].
+The NACES MPA was identified as a key biodiversity area from tracking data for 21 seabird species and designated under the OSPAR Convention in 2021 [@butchart2026extent].
+It shows that international cooperation can protect a large pelagic area [@rouyer2026highly; @butchart2026extent].
+Even so, MPAs must be large, well managed, well resourced, and well connected, and they cannot replace bycatch mitigation [@rouyer2026highly].
 
 In its unprotected foraging area, Laysan albatross faces potential threats.
 Commercial fisheries bycatch is the most significant at-sea threat to the species [@copello2014spatial; @birdlife2018phoebastria].
