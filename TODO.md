@@ -41,8 +41,8 @@
 
 ## Figures
 
-- [ ] Retitle the two unused first-paper figures to the foraging component and update their DOCS lines — `reports/figures/gps_albatross_50_percent_potential_kba_ars_all_without_mpa.png`, `reports/figures/gps_albatross_50_percent_potential_kba_ars_guadalupe_with_mpa.png`, `src/plot_potential_kba_all.R`, `src/plot_kba_guadalupe_mpa_intersection.R`, `DOCS.md`.
-  Test: Grep DOCS.md and the two figure paths for potential_kba and find none. Both headings name the foraging component.
+- [ ] Retitle the two unused first-paper figures to the foraging area and update their DOCS lines — `reports/figures/gps_albatross_50_percent_potential_kba_ars_all_without_mpa.png`, `reports/figures/gps_albatross_50_percent_potential_kba_ars_guadalupe_with_mpa.png`, `src/plot_potential_kba_all.R`, `src/plot_kba_guadalupe_mpa_intersection.R`, `DOCS.md`.
+  Test: Grep DOCS.md and the two figure paths for potential_kba and find none. Both headings name the foraging area.
 
 ## Exploratory analysis
 

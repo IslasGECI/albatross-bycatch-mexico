@@ -12,7 +12,7 @@
 # individuos y viajes. Lee las superficies KDE, la evaluación de
 # representatividad, la rejilla de uso, el área núcleo y el umbral para extraer
 # analizados, representatividad, la escala, rango por celda, medidas de la rejilla, las
-# cuatro áreas y el umbral. Formatea las áreas, convierte el lado y el área de
+# cinco áreas y el umbral. Formatea las áreas, convierte el lado y el área de
 # la celda a kilómetros, calcula el porcentaje protegido y combina los valores
 # en un JSON plano en data/processed/first_paper_values.json.
 #
@@ -536,6 +536,7 @@ methods_list <- list(
   colony_radius_km2 = area_km2_formatted[["colony_radius"]],
   core_area_km2 = area_km2_formatted[["core_area"]],
   core_area_inside_mpa_km2 = area_km2_formatted[["inside_mpa"]],
+  foraging_component_inside_mpa_km2 = area_km2_formatted[["foraging_component_inside_mpa"]],
   overlap_index_proportion = overlap_index_proportion,
   overlap_index_percentage = overlap_index_percentage,
   n_tracking_seasons = n_tracking_seasons,

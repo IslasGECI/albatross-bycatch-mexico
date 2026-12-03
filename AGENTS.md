@@ -42,7 +42,7 @@ docker exec albatross-bycatch-mexico_dev src/check_manuscript_style.sh '<glob>'
 
 - **EEZ mask**: `export_eez_mask_in_grid.R` → `data/processed/eez_mask_in_grid.gpkg`, column `in_eez_outside_gulf`.
 - **Foraging threshold**: `create_foraging_component_threshold.R` → `foraging_component_threshold.json`; mirrors `track2KBA`'s tier rule until bycatch records the attribute (see `TODO.md`).
-- **Core area**: `create_core_area.R` → `core_area.gpkg`; the foraging component united with three 60 km disks plus its MPA clip, one row per layer with `area_km2`.
+- **Core area**: `create_core_area.R` → `core_area.gpkg`; the foraging area united with the three breeding areas plus its MPA clip, one row per layer with `area_km2`.
 - **UD overlap**: `export_ud_in_grid.R` → `ud_in_grid.gpkg`; `export_ud_grid_to_json.R` → `ud_grid.json` (columns, rows, cell side, cell area); `export_ud_vms_longline_udoi.R` → `ud_vms_longline_udoi.gpkg`; `compute_udoi.R` → `longline_udoi.json` (UDOI = n_overlap × Σ(product)); `plot_ud_vms_longline_udoi.R` titles from the JSON.
 - **GFW hot spots**: `export_longline_events_long.R`; `export_gfw_longline_in_grid.R` → `gfw_longline_in_grid.gpkg`; `compute_gfw_longline_hotspot.R` (Getis-Ord Gi*) → `gfw_longline_hotspot_all.gpkg`; plots with `plot_gfw_longline_hotspot*.R`, binary at z ≥ 1.96.
 
@@ -81,9 +81,9 @@ Every `src/` script opens with a Spanish, imperative header: title, context, des
 - **Point comments**: one `<!-- point: … -->` per paragraph, unquoted, one sentence of ≤20 words stating the idea, so a prose edit leaves it true.
 - **Code availability**: the methods name `track2KBA` and cite the concept DOI; function detail and links stay out.
 - **Counts**: report exactly two, tagged individuals summed over seasons and colonies and analyzed individuals with a kernel density surface; drop identifier and reconciliation counts.
-- **Colony radius**: the 60 km zone is a radius, never a ring or a circle, following Beal et al.; `disk` appears once, in the core-area definition.
-- **Core area**: the Methods defines it once as the foraging component united with the 60 km disk; the Introduction names it, the Results uses it.
-- **Foraging component**: the cells where individual 50% UDs overlap enough to reach 10% of the population; full phrase until a sentence exceeds 25 words, then the term; never a KBA.
+- **Colony radius**: the 60 km zone is a radius, never a ring or a circle, following Beal et al.; `disk` appears once, in the breeding-area definition.
+- **Core area**: the Methods defines it once as the foraging area united with the breeding area; the Introduction names it, the Results uses it.
+- **Foraging area**: the cells where individual 50% UDs overlap enough to reach 10% of the population; full phrase until a sentence exceeds 25 words, then the term; never a KBA.
 
 ### Presentation (`presentations/`)
 - **Source**: `presentations/presentation.mustache.md` holds every slide in one file, and `presentations/metadata.yaml` sets the title, language, aspect ratio, and theme; there is no numbered-section split and no concatenation step.
