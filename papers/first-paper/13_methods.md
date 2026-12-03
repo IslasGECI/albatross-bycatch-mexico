@@ -166,12 +166,12 @@ For each cell of the grid, we counted the number of individuals whose 50% UD ove
 The representativeness assessment averages the KDEs of a resampled subset of individuals to obtain a UD.
 It indicates whether the areas identified as important for the sample are valid for the entire population.
 It measures the inclusion rate, the proportion of locations from individuals outside the subsample that fall inside the estimated area.
-It also sets the threshold percentage of the population that we use to define the foraging component.
+It also sets the threshold percentage of the population that we use to define the foraging area.
 
-<!-- M_core_area — Point: The core area combines the feeding and breeding habitats. -->
-The foraging component is the cells where the individual 50% UDs overlap enough to reach the threshold set by the representativeness assessment.
-We excluded trips that stayed within the breeding area from the foraging analysis, but the core area still includes that area as breeding habitat.
-We define the core area as the union of the foraging component and the breeding area.
+<!-- M_core_area — Point: The core area combines the foraging and breeding areas. -->
+The foraging area is the cells where the individual 50% UDs overlap enough to reach the threshold set by the representativeness assessment.
+We excluded trips that stayed within the breeding area from the foraging analysis, but the core area still includes it.
+We define the core area as the union of the foraging area and the breeding area.
 These are the two areas the population needs during the breeding season.
 
 ### Overlap of core areas with MPAs

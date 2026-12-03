@@ -5,7 +5,7 @@
 - Hourglass — Opening wide on the global pelagic gap; resolving into the lesson that island-anchored protection misses an offshore core. D_contribution repays the opening.
 - OPENING — Seabirds are among the most threatened groups of birds, and the tool for protecting them at sea is anchored to land, so pelagic species are missed.
 - CHALLENGE — No study has quantified how much Laysan albatross core area in Mexico falls inside MPAs; we ask where it lies and test the hypothesis of limited coverage.
-- ACTION — Records become foraging trips, trips become individual surfaces, and the surfaces give the foraging component, which joins the 60 km radius to form the core area we test against MPAs.
+- ACTION — Records become foraging trips, trips become individual surfaces, and the surfaces give the foraging area, which joins the breeding area to form the core area we test against MPAs.
 - RESOLUTION — The headline is one percentage on the union basis; location, not magnitude, carries its meaning: protection hugs islands while the core area lies offshore.
 
 ## INTRODUCTION — Opening and Challenge
@@ -33,7 +33,7 @@ Question: How were the data obtained and analyzed, and how is the overlap measur
 - M_preparation — Job: Describe how records became foraging trips; Question: Which trips count as foraging?; Arc: development
 - M_kde — Job: Describe the smoothing scale, the individual surfaces, and the grid that counts them; Question: How is use estimated for each individual?; Arc: development
 - M_representativeness — Job: Describe the test that the sample stands for the population and the threshold it sets; Question: Does the sample represent the population?; Arc: development
-- M_core_area — Job: Define the foraging component and the core area; Question: What counts as the core area?; Arc: development
+- M_core_area — Job: Define the foraging area and the core area; Question: What counts as the core area?; Arc: development
 - M_overlap_index — Job: Define the index that measures overlap with MPAs; Question: How is overlap measured?; Arc: resolution
 - M_ethics — Job: State the handling standards and the permits; Question: Was the work authorized and did it avoid harm?; Arc: development
 
@@ -45,7 +45,7 @@ Question: Where are the core areas, and how much of them is protected?
 - R_tracks — Job: Report the routes the pooled tracks follow; Question: Where did the tracked birds go?; Arc: opening
 - R_representativeness — Job: Report the sample's representativeness and the threshold it sets; Question: Does the sample stand for the population?; Arc: development
 - R_heavy_use — Job: Report where use concentrates; Question: Which waters are used most?; Arc: development
-- R_foraging_component — Job: Report the delineated area of greatest overlap; Question: Which cells become the foraging component?; Arc: development
+- R_foraging_area — Job: Report the delineated area of greatest overlap; Question: Which cells become the foraging area?; Arc: development
 - R_measure — Job: Report the areas, the protected part, and the index; Question: How much of the core area is protected?; Arc: resolution
 
 ## DISCUSSION — Action and Resolution

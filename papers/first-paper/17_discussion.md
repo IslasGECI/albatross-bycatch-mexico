@@ -1,8 +1,8 @@
 # Discussion
 
 Laysan albatross make foraging trips that stretches over a wide area of the northeastern Pacific that incorporate long-distance foraging trips while breeding at Guadalupe, Clarion, and San Benedicto islands in Mexico, with some foraging trips reaching as far north as XXX.
-Our results show that only {{overlap_index_percentage}} percent of the core area falls inside MPAs, that encompasses breeding colonies and foraging areas of the species.
-However, while these Mexican MPAs offer active conservation and protection to 100% of breeding areas of Laysan albatross, they do not protect the foraging component within the EEZ used by Laysan albatross, dropping to a mere XXX%.
+Our results show that only {{overlap_index_percentage}} percent of the core area falls inside MPAs, which encompasses the breeding and foraging areas of the species.
+However, while these Mexican MPAs offer active conservation and protection to 100% of breeding areas of Laysan albatross, they do not protect the foraging area within the EEZ used by Laysan albatross, dropping to a mere XXX%.
 [[ R50 — "as far north as XXX" — el dato quedó como -------; falta el lugar ]]
 [[ R31 — "Laysan albatross make foraging trips..." — En el primer párrafo de la discusión recapitulamos los resultados relevantes, esto nos permite tener un guion para abordar cada uno a profundidad en la discusión. ]]
 [[ R32 — "only {{overlap_index_percentage}} percent of the core area falls inside MPAs" — Sí, pero por eso la confusión que yo tenía, es que todo es relativo y depende cómo se cuenta, por ejemplo, primero, el 40% del área cubierta para una especie altamente migratoria a mi se me hace muchísimo, pero el tema es que el enfoque no debería ser solo con las "core areas", sino separar, bueno sí, las core areas en donde las MPAs protegen pienso 100% de las "breeding areas" (palmadita a la CONANP), pero un qué será, menos del 5% de los foraging components, no? R35 añade: y si es 1% de los foraging components? ]]
@@ -15,16 +15,15 @@ Therefore, our conclusions and inferences on Laysan albatross foraging trips dis
 However, this period is the most relevant for protection, given that the population is likely most vulnerable during the breeding season as on their success lies the sustainability of the Laysan albatross population in Mexico.
 [[ R36 — "the breeding season" — Robustecer el párrafo ]]
 
-In Mexico, the foraging component of the core area of Laysan albatross extends beyond the boundaries and thus protection of existing MPAs, which are primarily island-anchored.
+In Mexico, the foraging area within the Laysan albatross core area extends beyond the existing MPAs, which are primarily island-anchored.
 This coverage deficit agrees with what has been reported by @critchley2018marine for pelagic species.
 Currently, establishing and enforcing an MPA in offshore waters is hard.
 [[ R51 — "Currently, establishing and enforcing an MPA in offshore waters is hard" — Discuss why is it hard, has It been tried elsewhere, focused on which species or conservation goals, has it been successful? citations… ]]
 
-In its unprotected core area, Laysan albatross faces potential threats.
+In its unprotected foraging area, Laysan albatross faces potential threats.
 Commercial fisheries bycatch is the most significant at-sea threat to the species [@copello2014spatial].
 Assessing bycatch risk of Laysan albatross in foraging areas in Mexico is a next logical step.
 [[ R52 — "Commercial fisheries bycatch is the most significant at-sea threat" — Fortalecer este párrafo con más ideas, qué tipos de pesquerías son las que presentan mayor riesgo para la especie? en qué regiones se ha explorado esto? Si no se ha explorado para la especie con qué especies de historia de vida similar se ha estudiado? Hay valores del impacto sobre la población? Cómo afecta en la etapa del ciclo de vida que estamos evaluando? ]]
-[[ R38 — "In its unprotected core area" — Por esto considero que es mejor usar lo de "feeding area" o lo del "feeding component", porque aquí creamos una "core area" que para fines de la discusión tenemos que volver a desagregar, no tiene mucho sentido hacer esto, y lo hace más confuso. ]]
 
 Given the likely high threat Laysan albatross face during their foraging trips to non-protected open ocean areas, alternative conservation options should be explored.
 One option is to incorporate data from other species that use the same core area.
