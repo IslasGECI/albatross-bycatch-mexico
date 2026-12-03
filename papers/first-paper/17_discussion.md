@@ -5,10 +5,9 @@ Some trips reach as far north as the Gulf of Alaska.
 Our results show that only {{overlap_index_percentage}} percent of the core area falls inside MPAs.
 That figure mixes two very different parts: the MPAs cover {{breeding_area_inside_mpa_percentage}} percent of the breeding area but only {{foraging_component_inside_mpa_percentage}} percent of the foraging area.
 
-The main limitation in our data analysis is that the data cover only the breeding season.
-Therefore, our conclusions and inferences on Laysan albatross foraging trips distribution apply only to that period.
-However, this period is the most relevant for protection, given that the population is likely most vulnerable during the breeding season as on their success lies the sustainability of the Laysan albatross population in Mexico.
-[[ R36 — "the breeding season" — Robustecer el párrafo ]]
+The data cover only the breeding season, so our conclusions apply only to that period.
+During the rest of the year, the birds leave the colonies and may use areas this analysis does not cover.
+We focus on the breeding season because the population is likely most vulnerable then, and its growth depends on reproductive success.
 
 In Mexico, the foraging area within the Laysan albatross core area extends beyond the existing MPAs, which are primarily island-anchored.
 This coverage deficit agrees with what has been reported by @critchley2018marine for pelagic species.
