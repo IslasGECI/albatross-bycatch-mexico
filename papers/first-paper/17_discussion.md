@@ -18,9 +18,15 @@ The NACES MPA, designated under the OSPAR Convention from tracking data for 21 s
 Even so, MPAs must be large, well managed, well resourced, and well enforced, and they cannot replace bycatch mitigation [@rouyer2026highly].
 
 In its unprotected foraging area, Laysan albatross faces potential threats.
-Commercial fisheries bycatch is the most significant at-sea threat to the species [@copello2014spatial].
-Assessing bycatch risk of Laysan albatross in foraging areas in Mexico is a next logical step.
-[[ R52 — "Commercial fisheries bycatch is the most significant at-sea threat" — Fortalecer este párrafo con más ideas, qué tipos de pesquerías son las que presentan mayor riesgo para la especie? en qué regiones se ha explorado esto? Si no se ha explorado para la especie con qué especies de historia de vida similar se ha estudiado? Hay valores del impacto sobre la población? Cómo afecta en la etapa del ciclo de vida que estamos evaluando? ]]
+Commercial fisheries bycatch is the most significant at-sea threat to the species [@copello2014spatial; @birdlife2018phoebastria].
+Pelagic longline fisheries in the North Pacific are the main risk, and demersal longline and driftnet gears also kill birds [@naughton2007conservation; @birdlife2018phoebastria].
+Pelagic longliners in the North Pacific may kill 5,000–18,000 Laysan albatross per year, with 8,000 the most likely figure [@birdlife2018phoebastria].
+An earlier estimate put demersal longline bycatch in the Bering Sea and Gulf of Alaska at about 715 birds per year [@birdlife2018phoebastria].
+A recent estimate for Alaskan groundfish and halibut fisheries is about 156 birds per year [@birdlife2018phoebastria].
+The high-seas driftnet fishery killed more than 17,500 birds in 1990 alone, before it closed [@birdlife2018phoebastria; @naughton2007conservation].
+Bycatch lowers adult survival, a key demographic rate for the breeding population [@naughton2007conservation].
+Japanese and Taiwanese longline bycatch remains largely unknown, which limits the population-level estimate [@birdlife2018phoebastria].
+Assessing bycatch risk of Laysan albatross in foraging areas in Mexico is a next logical step, following the eastern Pacific overlap analysis [@crear2026albatross].
 
 Given the likely high threat Laysan albatross face during their foraging trips to non-protected open ocean areas, alternative conservation options should be explored.
 One option is to incorporate data from other species that use the same core area.
