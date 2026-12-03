@@ -62,5 +62,6 @@ Table: Areas inside Mexico's EEZ and inside its MPAs, and the percentage of each
 The foraging area spans {{foraging_component_km2}} km$^2$, and the breeding area spans {{colony_radius_km2}} km$^2$.
 In total, the core area spans {{core_area_km2}} km$^2$, of which {{core_area_inside_mpa_km2}} km$^2$ is inside MPAs.
 The overlap index is $\frac{A_{i,j}}{A_i}$ = {{overlap_index_proportion}}; that is, {{overlap_index_percentage}}% of the core area is inside MPAs.
+{{breeding_area_inside_mpa_percentage}}% of the breeding area is inside MPAs, and {{foraging_component_inside_mpa_percentage}}% of the foraging area is inside MPAs.
 
 \FloatBarrier

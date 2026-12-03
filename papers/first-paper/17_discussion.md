@@ -2,14 +2,14 @@
 
 Laysan albatross breeding at Guadalupe, Clarion, and San Benedicto islands forage across the northeastern Pacific.
 Some trips reach as far north as the Gulf of Alaska.
-Our results show that only {{overlap_index_percentage}} percent of the core area falls inside MPAs.
-That figure mixes two very different parts: the MPAs cover {{breeding_area_inside_mpa_percentage}} percent of the breeding area but only {{foraging_component_inside_mpa_percentage}} percent of the foraging area.
+Only {{foraging_component_inside_mpa_percentage}} percent of the foraging area falls inside MPAs.
+The core area's {{overlap_index_percentage}} percent is driven by the breeding area, of which {{breeding_area_inside_mpa_percentage}} percent is protected.
 
 The data cover only the breeding season, so our conclusions apply only to that period.
 During the rest of the year, the birds leave the colonies and may use areas this analysis does not cover.
 We focus on the breeding season because the population is likely most vulnerable then, and its growth depends on reproductive success.
 
-In Mexico, the foraging area within the Laysan albatross core area extends beyond the existing MPAs, which are primarily island-anchored.
+In Mexico, the foraging area of the Laysan albatross extends beyond the existing MPAs, which are primarily island-anchored.
 This coverage deficit agrees with what has been reported by @critchley2018marine for pelagic species.
 Currently, establishing and enforcing an MPA in offshore waters is hard.
 Only nine MPAs in the high seas protect 1.3% of the Atlantic, although those waters are as important as national waters for highly mobile seabirds [@rouyer2026highly].
@@ -31,7 +31,7 @@ A recent eastern Pacific overlap analysis excluded Laysan albatross, so assessin
 
 This study incorporates and extends the data from @hernandez2019sexual and @castillo2026breeding.
 This study is the first to use {{n_tracking_span_years}} years of tracking data from three colonies to identify the areas important for Laysan albatross in Mexico.
-Furthermore, it is the first to use *track2KBA* [@beal2021track2kba] to identify the Laysan albatross core areas.
+Furthermore, it is the first to use *track2KBA* [@beal2021track2kba] to identify the Laysan albatross foraging areas.
 *track2KBA* is a population-level method, developed from individual trajectories and extrapolated to the population scale.
 It is designed for evaluation against quantitative criteria of regional or global significance, such as the Key Biodiversity Areas (KBA) standard [@butchart2026extent].
 This standardized package allows comparisons with other regions or species that custom analyses do not allow.

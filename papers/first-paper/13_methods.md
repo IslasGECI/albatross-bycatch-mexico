@@ -3,9 +3,9 @@
 
 ## Study Area
 
-<!-- M_study_area — Point: We tested whether Mexico's MPAs contain the core areas used during breeding. -->
-We studied the core areas used by Laysan albatross within Mexico's Exclusive Economic Zone (EEZ).
-Specifically, during its breeding season, we assessed whether Mexico's MPAs encompass core areas used by the Laysan albatross.
+<!-- M_study_area — Point: We tested whether Mexico's MPAs contain the foraging areas used during breeding. -->
+We studied the foraging areas used by Laysan albatross within Mexico's Exclusive Economic Zone (EEZ).
+Specifically, during its breeding season, we assessed whether Mexico's MPAs encompass foraging areas used by the Laysan albatross.
 The MPAs of interest for this study were the marine components of three protected natural areas.
 Guadalupe Island Biosphere Reserve and Revillagigedo National Park hosted the three albatross colonies.
 The Pacific Islands of the Baja California Peninsula Biosphere Reserve lay along the foraging paths used by the albatross during its breeding season.
@@ -88,7 +88,7 @@ Despite model changes, all devices have similar accuracy and were programmed wit
 
 <!-- M_tracking — Point: Breeding-season records are comparable across years and can be pooled. -->
 We focused solely on albatross that nest on the Guadalupe, Clarion, and San Benedicto islands.
-We used a long time series spanning {{n_tracking_span_years}} years to identify the core areas that persist across interannual variability.
+We used a long time series spanning {{n_tracking_span_years}} years to identify the foraging areas that persist across interannual variability.
 We have tracking data for {{n_tracking_seasons}} of the {{tracking_season_span}} seasons.
 While some inherent interannual variability could exist, we assumed that this dataset would be long enough to capture persistent movement patterns representative of the whole Laysan albatross population that nests in Mexico.
 We grouped all {{n_tracking_seasons}} seasons without distinguishing between years.
@@ -170,7 +170,7 @@ It also sets the threshold percentage of the population that we use to define th
 
 <!-- M_core_area — Point: The core area combines the foraging and breeding areas. -->
 The foraging area is the cells where the individual 50% UDs overlap enough to reach the threshold set by the representativeness assessment.
-We restricted the foraging area and the breeding area to Mexico's EEZ before measuring them.
+We restricted the foraging area to Mexico's EEZ before measuring them.
 We excluded trips that stayed within the breeding area from the foraging analysis, but the core area still includes it.
 We define the core area as the union of the foraging area and the breeding area.
 These are the two areas the population needs during the breeding season.
