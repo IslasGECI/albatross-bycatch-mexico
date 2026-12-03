@@ -3,8 +3,9 @@
 #
 # Contexto (Por qué):
 # El artículo reporta el área de la componente de alimentación, la del disco de
-# 60 km de radio, la de su unión como área núcleo, la de la parte protegida y la
-# de la componente de alimentación dentro de las AMP.
+# 60 km de radio, la de su unión como área núcleo, la de la parte protegida, la
+# de la componente de alimentación dentro de las AMP y la del área de cría
+# dentro de las AMP.
 # Esas áreas son medidas geométricas y el guion de valores no las calcula, así
 # que viven en un artefacto propio que el guion de valores solo extrae.
 #
@@ -14,7 +15,7 @@
 # valida las geometrías. Construye un disco de 60 km alrededor de cada colonia y
 # lo une con el sitio potencial como área núcleo. Intersecta el área núcleo con
 # las áreas marinas protegidas, intersecta también la componente de alimentación
-# con las AMP y calcula el área de cada capa en km².
+# y el área de cría con las AMP y calcula el área de cada capa en km².
 #
 # Entradas:
 # data/processed/kba_potential_site_all.gpkg
@@ -59,13 +60,14 @@ colony_config_paths <- c(
 )
 # Ruta del GeoPackage que almacenará el área de cada capa
 output_gpkg_path <- "data/processed/core_area.gpkg"
-# Etiquetas de las cinco capas que se exportan como filas del GeoPackage
+# Etiquetas de las seis capas que se exportan como filas del GeoPackage
 layer_labels <- c(
   "foraging_component",
   "colony_radius",
   "core_area",
   "inside_mpa",
-  "foraging_component_inside_mpa"
+  "foraging_component_inside_mpa",
+  "breeding_area_inside_mpa"
 )
 # CRS geográfico de los centros de colonia, tal como vienen en la configuración
 geographic_crs <- st_crs(4326)
@@ -129,6 +131,9 @@ inside_mpa_sf <- st_intersection(core_area_sf, mexico_mpa_sf) |>
 # Intersecta la componente de alimentación con las AMP para obtener su parte protegida
 foraging_component_inside_mpa_sf <- st_intersection(foraging_component_sf, mexico_mpa_sf) |>
   st_make_valid()
+# Intersecta el área de cría con las AMP para obtener su parte protegida
+breeding_area_inside_mpa_sf <- st_intersection(colony_radius_sf, mexico_mpa_sf) |>
+  st_make_valid()
 # Calcula el área de la componente de alimentación en km²
 foraging_component_area_km2 <- sum(as.numeric(st_area(foraging_component_sf))) / m2_per_km2
 # Calcula el área de los discos de 60 km en km²
@@ -139,7 +144,9 @@ core_area_km2 <- sum(as.numeric(st_area(core_area_sf))) / m2_per_km2
 inside_mpa_area_km2 <- sum(as.numeric(st_area(inside_mpa_sf))) / m2_per_km2
 # Calcula el área de la componente de alimentación dentro de las AMP en km²
 foraging_component_inside_mpa_area_km2 <- sum(as.numeric(st_area(foraging_component_inside_mpa_sf))) / m2_per_km2
-# Reúne las cinco geometrías en una sola capa con su etiqueta y su área
+# Calcula el área de cría dentro de las AMP en km²
+breeding_area_inside_mpa_area_km2 <- sum(as.numeric(st_area(breeding_area_inside_mpa_sf))) / m2_per_km2
+# Reúne las seis geometrías en una sola capa con su etiqueta y su área
 core_area_layers_sf <- st_sf(
   layer = layer_labels,
   area_km2 = c(
@@ -147,14 +154,16 @@ core_area_layers_sf <- st_sf(
     colony_radius_area_km2,
     core_area_km2,
     inside_mpa_area_km2,
-    foraging_component_inside_mpa_area_km2
+    foraging_component_inside_mpa_area_km2,
+    breeding_area_inside_mpa_area_km2
   ),
   geometry = c(
     st_geometry(foraging_component_sf),
     st_geometry(colony_radius_sf),
     st_geometry(core_area_sf),
     st_geometry(inside_mpa_sf),
-    st_geometry(foraging_component_inside_mpa_sf)
+    st_geometry(foraging_component_inside_mpa_sf),
+    st_geometry(breeding_area_inside_mpa_sf)
   )
 )
 

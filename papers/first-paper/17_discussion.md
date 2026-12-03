@@ -2,12 +2,8 @@
 
 Laysan albatross breeding at Guadalupe, Clarion, and San Benedicto islands forage across the northeastern Pacific.
 Some trips reach as far north as the Gulf of Alaska.
-Our results show that only {{overlap_index_percentage}} percent of the core area falls inside MPAs, which encompasses the breeding and foraging areas of the species.
-However, while these Mexican MPAs offer active conservation and protection to 100% of breeding areas of Laysan albatross, they do not protect the foraging area within the EEZ used by Laysan albatross, dropping to a mere XXX%.
-[[ R32 — "only {{overlap_index_percentage}} percent of the core area falls inside MPAs" — Sí, pero por eso la confusión que yo tenía, es que todo es relativo y depende cómo se cuenta, por ejemplo, primero, el 40% del área cubierta para una especie altamente migratoria a mi se me hace muchísimo, pero el tema es que el enfoque no debería ser solo con las "core areas", sino separar, bueno sí, las core areas en donde las MPAs protegen pienso 100% de las "breeding areas" (palmadita a la CONANP), pero un qué será, menos del 5% de los foraging components, no? R35 añade: y si es 1% de los foraging components? ]]
-[[ R43 — "Table 5 and the 40% claim" — y luego con base en esto, viendo la tabla 5 no me cuadran para nada los números, porque el core area dentro del MPA no debería ser tan alto, al menos con base en la Fig. 4 se ve que ese valor debería ser mínimo, no casi el 50% como sugiere la tabla ]]
-[[ R33 — "100% of breeding areas" — correct? ]]
-[[ R34 — "dropping to a mere XXX%" — Calcular el % que corresponde a "foraging component" dentro de MPAs ]]
+Our results show that only {{overlap_index_percentage}} percent of the core area falls inside MPAs.
+That figure mixes two very different parts: the MPAs cover {{breeding_area_inside_mpa_percentage}} percent of the breeding area but only {{foraging_component_inside_mpa_percentage}} percent of the foraging area.
 
 The main limitation in our data analysis is that the data cover only the breeding season.
 Therefore, our conclusions and inferences on Laysan albatross foraging trips distribution apply only to that period.

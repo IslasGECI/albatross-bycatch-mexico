@@ -50,7 +50,7 @@ Green surfaces show Mexican marine protected areas, and the blue line delimits M
 
 <!-- R_measure — Point: The table reports one area per layer, including the part inside MPAs. -->
 
-Table: Areas of the foraging area, the breeding area, the core area, the core area inside MPAs, and the foraging area inside MPAs\label{table-core-area}.
+Table: Areas of the foraging area, the breeding area, the core area, and their protected parts\label{table-core-area}.
 
 | Layer | Area (km$^2$) |
 |:--|--:|
@@ -59,6 +59,7 @@ Table: Areas of the foraging area, the breeding area, the core area, the core ar
 | Core area | {{core_area_km2}} |
 | Core area inside MPAs | {{core_area_inside_mpa_km2}} |
 | Foraging area inside MPAs | {{foraging_component_inside_mpa_km2}} |
+| Breeding area inside MPAs | {{breeding_area_inside_mpa_km2}} |
 
 <!-- R_measure — Point: A minority of the core area falls inside Mexican MPAs. -->
 The foraging area spans {{foraging_component_km2}} km$^2$, and the breeding area spans {{colony_radius_km2}} km$^2$.

@@ -12,7 +12,7 @@
 # individuos y viajes. Lee las superficies KDE, la evaluación de
 # representatividad, la rejilla de uso, el área núcleo y el umbral para extraer
 # analizados, representatividad, la escala, rango por celda, medidas de la rejilla, las
-# cinco áreas y el umbral. Formatea las áreas, convierte el lado y el área de
+# seis áreas y el umbral. Formatea las áreas, convierte el lado y el área de
 # la celda a kilómetros, calcula el porcentaje protegido y combina los valores
 # en un JSON plano en data/processed/first_paper_values.json.
 #
@@ -246,6 +246,12 @@ overlap_index_proportion <- (area_km2_by_layer[["inside_mpa"]] / area_km2_by_lay
 # Calcula el índice de solapamiento como porcentaje, redondeado a entero
 overlap_index_percentage <- (100 * area_km2_by_layer[["inside_mpa"]] / area_km2_by_layer[["core_area"]]) |>
   round()
+# Calcula el porcentaje del área de cría dentro de las AMP, con un decimal
+breeding_area_inside_mpa_percentage <- (100 * area_km2_by_layer[["breeding_area_inside_mpa"]] / area_km2_by_layer[["colony_radius"]]) |>
+  round(digits = 1)
+# Calcula el porcentaje de la componente de alimentación dentro de las AMP, con dos decimales
+foraging_component_inside_mpa_percentage <- (100 * area_km2_by_layer[["foraging_component_inside_mpa"]] / area_km2_by_layer[["foraging_component"]]) |>
+  round(digits = 2)
 # Redondea y formatea las áreas con separador de miles para el texto del artículo
 area_km2_formatted <- area_km2_by_layer |>
   round() |>
@@ -537,6 +543,9 @@ methods_list <- list(
   core_area_km2 = area_km2_formatted[["core_area"]],
   core_area_inside_mpa_km2 = area_km2_formatted[["inside_mpa"]],
   foraging_component_inside_mpa_km2 = area_km2_formatted[["foraging_component_inside_mpa"]],
+  breeding_area_inside_mpa_km2 = area_km2_formatted[["breeding_area_inside_mpa"]],
+  breeding_area_inside_mpa_percentage = breeding_area_inside_mpa_percentage,
+  foraging_component_inside_mpa_percentage = foraging_component_inside_mpa_percentage,
   overlap_index_proportion = overlap_index_proportion,
   overlap_index_percentage = overlap_index_percentage,
   n_tracking_seasons = n_tracking_seasons,
