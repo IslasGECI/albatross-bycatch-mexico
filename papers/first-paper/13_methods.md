@@ -165,7 +165,7 @@ For each cell of the grid, we counted the number of individuals whose 50% UD ove
 <!-- M_representativeness — Point: The representativeness assessment tests whether the sample stands for the population. -->
 The representativeness assessment averages the KDEs of a resampled subset of individuals to obtain a UD.
 It indicates whether the areas identified as important for the sample are valid for the entire population.
-It measures the inclusion of locations from the individuals not in the subsample.
+It measures the inclusion rate, the proportion of locations from individuals outside the subsample that fall inside the estimated area.
 It also sets the threshold percentage of the population that we use to define the foraging component.
 
 <!-- M_core_area — Point: The core area combines the feeding and breeding habitats. -->

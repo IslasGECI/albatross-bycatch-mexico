@@ -21,7 +21,6 @@ The blue line delimits Mexico's Exclusive Economic Zone, and green lines outline
 The sample of {{n_analyzed_individuals}} individuals from the three colonies that likely use different areas of the Mexican Pacific has a representativeness of {{representativeness_percent}}%, and the threshold that defines the foraging component is {{foraging_component_threshold_percent}}% of the population (Fig. \ref{fig-representativeness}).
 After this sample size, the inclusion rate curve flattens at the right, reaching a saturation point.
 This analysis suggests that our tracking sample adequately represents the foraging trip distribution of the Laysan albatross population from the three colonies during their breeding season.
-[[ R27 — "the inclusion rate curve" — Tiene sentido esto que agregué? En específico creo que sería bueno decir qué es la "inclusion rate" el número de viajes, de individuos de viajes por individuos? ]]
 
 ![
 Representativeness of the analyzed sample of Laysan albatross (_Phoebastria immutabilis_) GPS tracks from the Guadalupe, Clarion, and San Benedicto colonies (2014–2026).
