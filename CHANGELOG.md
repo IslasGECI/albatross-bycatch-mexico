@@ -15,7 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- `reports/figures/gps_albatross_50_percent_potential_kba_ars_all_with_mpa.png` — described as the foraging component instead of a KBA contour
+- `reports/figures/gps_albatross_50_percent_potential_kba_ars_all_with_mpa.png` — described as the foraging component instead of a KBA contour, and its foraging component now stops at Mexico's EEZ
+
+### Removed
+
+- `src/export_kba_mpa_intersection.R` and its Makefile rule; `data/processed/core_area.gpkg` supplies the MPA intersection the paper reports
 
 ## [v0.4.0] - 2026-10-14
 

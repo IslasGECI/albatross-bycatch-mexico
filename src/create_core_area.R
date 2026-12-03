@@ -8,7 +8,8 @@
 # dentro de las AMP.
 # Esas áreas son medidas geométricas y el guion de valores no las calcula, así
 # que viven en un artefacto propio que el guion de valores solo extrae.
-# Todas las áreas reportadas quedan dentro de la ZEE de México.
+# La componente de alimentación queda dentro de la ZEE de México; el área de
+# cría incluye el suelo de las colonias.
 #
 # Descripción (Qué / Cómo):
 # Lee el sitio potencial, la rejilla de uso, las áreas marinas protegidas, la

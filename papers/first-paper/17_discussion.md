@@ -31,7 +31,7 @@ A recent eastern Pacific overlap analysis excluded Laysan albatross, so assessin
 
 This study incorporates and extends the data from @hernandez2019sexual and @castillo2026breeding.
 This study is the first to use {{n_tracking_span_years}} years of tracking data from three colonies to identify the areas important for Laysan albatross in Mexico.
-Furthermore, it is the first to use *track2KBA* [@beal2021track2kba] to identify the Laysan albatross foraging areas.
+Furthermore, it is the first to use *track2KBA* [@beal2021track2kba] to identify the Laysan albatross foraging area.
 *track2KBA* is a population-level method, developed from individual trajectories and extrapolated to the population scale.
 It is designed for evaluation against quantitative criteria of regional or global significance, such as the Key Biodiversity Areas (KBA) standard [@butchart2026extent].
 This standardized package allows comparisons with other regions or species that custom analyses do not allow.
