@@ -8,19 +8,22 @@
 # dentro de las AMP.
 # Esas áreas son medidas geométricas y el guion de valores no las calcula, así
 # que viven en un artefacto propio que el guion de valores solo extrae.
+# Todas las áreas reportadas quedan dentro de la ZEE de México.
 #
 # Descripción (Qué / Cómo):
-# Lee el sitio potencial, la rejilla de uso, las áreas marinas protegidas y la
-# configuración de las tres colonias. Proyecta las capas al CRS de la rejilla y
-# valida las geometrías. Construye un disco de 60 km alrededor de cada colonia y
-# lo une con el sitio potencial como área núcleo. Intersecta el área núcleo con
-# las áreas marinas protegidas, intersecta también la componente de alimentación
-# y el área de cría con las AMP y calcula el área de cada capa en km².
+# Lee el sitio potencial, la rejilla de uso, las áreas marinas protegidas, la
+# ZEE de México y la configuración de las tres colonias. Proyecta las capas al
+# CRS de la rejilla y valida las geometrías. Restringe el sitio potencial a la
+# ZEE, construye un disco de 60 km alrededor de cada colonia y lo une con el
+# sitio potencial como área núcleo. Intersecta el área núcleo con las áreas
+# marinas protegidas, intersecta también la componente de alimentación y el
+# área de cría con las AMP y calcula el área de cada capa en km².
 #
 # Entradas:
 # data/processed/kba_potential_site_all.gpkg
 # data/processed/ud_in_grid.gpkg (capa: "ud_in_grid")
 # data/processed/mexico_mpa.gpkg
+# data/external/Exclusive_economic_zone_Mexico.shp
 # config_trips_guadalupe.json
 # config_trips_clarion.json
 # config_trips_san_benedicto.json
@@ -37,6 +40,7 @@
 # - La rejilla define el CRS de trabajo, un área equivalente en metros
 # - El radio de cada disco se toma de inner_buff en la configuración
 # - Las geometrías se validan antes de unir e intersectar
+# - La componente de alimentación se restringe a la ZEE de México
 # - Cada fila guarda su geometría y su área en km²
 # ==========================================
 
@@ -52,6 +56,8 @@ input_potential_site_path <- "data/processed/kba_potential_site_all.gpkg"
 input_ud_in_grid_path <- "data/processed/ud_in_grid.gpkg"
 # Ruta del GeoPackage con las áreas marinas protegidas de México
 input_mpa_path <- "data/processed/mexico_mpa.gpkg"
+# Ruta del shapefile con la Zona Económica Exclusiva de México
+input_eez_path <- "data/external/Exclusive_economic_zone_Mexico.shp"
 # Rutas de la configuración de las tres colonias, con su centro y su radio
 colony_config_paths <- c(
   "config_trips_guadalupe.json",
@@ -71,6 +77,8 @@ layer_labels <- c(
 )
 # CRS geográfico de los centros de colonia, tal como vienen en la configuración
 geographic_crs <- st_crs(4326)
+# Fila del shapefile de la ZEE que contiene la ZEE completa de México
+eez_shp_row <- 2
 # Factor de conversión de kilómetros a metros para el radio de los discos
 m_per_km <- 1000
 # Factor de conversión de metros cuadrados a kilómetros cuadrados para las áreas
@@ -84,6 +92,8 @@ ud_in_grid_sf <- st_read(input_ud_in_grid_path, quiet = TRUE)
 foraging_component_sf <- st_read(input_potential_site_path, quiet = TRUE)
 # Importa las AMP de México
 mexico_mpa_sf <- st_read(input_mpa_path, quiet = TRUE)
+# Importa la ZEE de México
+mexico_eez_sf <- st_read(input_eez_path, quiet = TRUE)
 # Importa la configuración de cada colonia para tomar su centro y su radio
 colony_configs <- map(colony_config_paths, read_json)
 
@@ -103,6 +113,15 @@ mexico_mpa_sf <- mexico_mpa_sf |>
 foraging_component_sf <- st_make_valid(foraging_component_sf)
 # Valida las geometrías de las AMP antes de intersectarlas con el área núcleo
 mexico_mpa_sf <- st_make_valid(mexico_mpa_sf)
+# Proyecta la ZEE al CRS de trabajo de la rejilla
+mexico_eez_sf <- mexico_eez_sf |>
+  st_transform(working_crs)
+# Selecciona la fila con la ZEE completa de México y la valida
+mexico_eez_sf <- mexico_eez_sf[eez_shp_row, ] |>
+  st_make_valid()
+# Restringe la componente de alimentación a la ZEE antes de medirla y unirla
+foraging_component_sf <- st_intersection(foraging_component_sf, st_geometry(mexico_eez_sf)) |>
+  st_make_valid()
 # Convierte el radio de 60 km de cada colonia a metros para el buffer
 radius_m <- map_dbl(colony_configs, "inner_buff") * m_per_km
 # Construye los centros de las colonias en coordenadas geográficas

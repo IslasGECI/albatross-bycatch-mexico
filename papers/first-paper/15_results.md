@@ -31,10 +31,10 @@ The inclusion rate measures how much of the population's distribution the analyz
 ](reports/figures/gps_albatross_50_percent_representative_assessment_ars_all.png)
 
 <!-- R_heavy_use — Point: Heavy use concentrates between Guadalupe and the Baja California coast. -->
-Our results show that, based on the 50% of utilization distribution of individuals tracked, Laysan albatross have a spread foraging area along Mexico's Exclusive Economic Zone, as well as into USA's EEZ.
+Our results show that, based on the 50% utilization distribution of tracked individuals, Laysan albatross have a spread foraging area along Mexico's Exclusive Economic Zone.
 However, the area between Guadalupe Island and the coast of Baja California is the most used by the Laysan albatross.
 A second area of high use is northwest of Guadalupe Island, well within Mexico's EEZ (Fig. \ref{fig-heavy-use}).
-In addition, most of the area used by at least 10% of the population, the foraging area, falls within Mexico's EEZ (Fig. \ref{fig-foraging-component}).
+The foraging area is the cells used by at least 10% of the population (Fig. \ref{fig-foraging-component}).
 
 ![
 Number of tracked Laysan albatross (_Phoebastria immutabilis_) individuals (n = {{n_analyzed_individuals}}) whose 50% utilization distribution covers each grid cell (range {{n_individuals_per_cell_min}}–{{n_individuals_per_cell_max}})\label{fig-heavy-use}.
@@ -48,18 +48,15 @@ The foraging area comes from pooled tracking data of {{n_analyzed_individuals}} 
 Green surfaces show Mexican marine protected areas, and the blue line delimits Mexico's Exclusive Economic Zone\label{fig-foraging-component}.
 ](reports/figures/gps_albatross_50_percent_potential_kba_ars_all_with_mpa.png)
 
-<!-- R_measure — Point: The table reports one area per layer, including the part inside MPAs. -->
+<!-- R_measure — Point: The table reports each area inside the EEZ, its protected part, and the protected fraction. -->
 
-Table: Areas of the foraging area, the breeding area, the core area, and their protected parts\label{table-core-area}.
+Table: Areas inside Mexico's EEZ and inside its MPAs, and the percentage of each area that is protected\label{table-core-area}.
 
-| Layer | Area (km$^2$) |
-|:--|--:|
-| Foraging area | {{foraging_component_km2}} |
-| Breeding area | {{colony_radius_km2}} |
-| Core area | {{core_area_km2}} |
-| Core area inside MPAs | {{core_area_inside_mpa_km2}} |
-| Foraging area inside MPAs | {{foraging_component_inside_mpa_km2}} |
-| Breeding area inside MPAs | {{breeding_area_inside_mpa_km2}} |
+| Area | Inside MPAs (km$^2$) | Inside EEZ (km$^2$) | Percentage |
+|:--|--:|--:|--:|
+| Foraging area | {{foraging_component_inside_mpa_km2}} | {{foraging_component_km2}} | {{foraging_component_inside_mpa_percentage}} |
+| Breeding area | {{breeding_area_inside_mpa_km2}} | {{colony_radius_km2}} | {{breeding_area_inside_mpa_percentage}} |
+| Core area | {{core_area_inside_mpa_km2}} | {{core_area_km2}} | {{overlap_index_percentage}} |
 
 <!-- R_measure — Point: A minority of the core area falls inside Mexican MPAs. -->
 The foraging area spans {{foraging_component_km2}} km$^2$, and the breeding area spans {{colony_radius_km2}} km$^2$.

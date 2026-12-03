@@ -170,6 +170,7 @@ It also sets the threshold percentage of the population that we use to define th
 
 <!-- M_core_area — Point: The core area combines the foraging and breeding areas. -->
 The foraging area is the cells where the individual 50% UDs overlap enough to reach the threshold set by the representativeness assessment.
+We restricted the foraging area and the breeding area to Mexico's EEZ before measuring them.
 We excluded trips that stayed within the breeding area from the foraging analysis, but the core area still includes it.
 We define the core area as the union of the foraging area and the breeding area.
 These are the two areas the population needs during the breeding season.

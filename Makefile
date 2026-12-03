@@ -41,6 +41,7 @@ data/processed/core_area.gpkg: \
 	data/processed/kba_potential_site_all.gpkg \
 	data/processed/ud_in_grid.gpkg \
 	data/processed/mexico_mpa.gpkg \
+	data/external/Exclusive_economic_zone_Mexico.shp \
 	config_trips_guadalupe.json \
 	config_trips_clarion.json \
 	config_trips_san_benedicto.json

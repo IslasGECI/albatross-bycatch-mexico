@@ -30,7 +30,7 @@
 # tidyverse
 #
 # Notas:
-# - La capa core_area trae el componente, los discos, el área núcleo y el área dentro de AMP
+# - La capa core_area trae seis capas: componente, discos, área núcleo y las tres partes dentro de AMP
 # - El componente y los discos se extraen por la columna layer
 # - Los discos se dibujan solo con su perímetro, en el mismo púrpura del componente
 # - El área núcleo está en LAEA y se transforma a WGS 84 (EPSG:4326)
@@ -74,8 +74,8 @@ fig_dpi <- 300 # Resolución adecuada para reportes o publicaciones
 
 
 # ==== ENTRADAS ====
-# Importa el área núcleo con sus cuatro capas: componente, discos, área núcleo
-# y área dentro de AMP
+# Importa el área núcleo con sus seis capas: componente, discos, área núcleo,
+# área dentro de AMP, componente dentro de AMP y área de cría dentro de AMP
 core_area_sf <- st_read(input_core_area_path, quiet = TRUE)
 # Importa las Áreas Marinas Protegidas de México como contexto de las
 # zonas marinas protegidas existentes

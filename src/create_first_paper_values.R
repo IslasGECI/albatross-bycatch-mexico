@@ -239,13 +239,13 @@ cell_area_km2 <- (ud_grid_metadata$cell_area_m2 / 1000000) |>
 # Nombra el área de cada capa con su etiqueta para extraerla por nombre
 area_km2_by_layer <- core_area_sf$area_km2
 names(area_km2_by_layer) <- core_area_sf$layer
-# Calcula el índice de solapamiento como proporción y lo formatea a dos decimales
+# Calcula el índice de solapamiento como proporción y lo formatea a tres decimales
 overlap_index_proportion <- (area_km2_by_layer[["inside_mpa"]] / area_km2_by_layer[["core_area"]]) |>
-  round(digits = 2) |>
-  format(nsmall = 2, trim = TRUE)
-# Calcula el índice de solapamiento como porcentaje, redondeado a entero
+  round(digits = 3) |>
+  format(nsmall = 3, trim = TRUE)
+# Calcula el índice de solapamiento como porcentaje, con un decimal
 overlap_index_percentage <- (100 * area_km2_by_layer[["inside_mpa"]] / area_km2_by_layer[["core_area"]]) |>
-  round()
+  round(digits = 1)
 # Calcula el porcentaje del área de cría dentro de las AMP, con un decimal
 breeding_area_inside_mpa_percentage <- (100 * area_km2_by_layer[["breeding_area_inside_mpa"]] / area_km2_by_layer[["colony_radius"]]) |>
   round(digits = 1)
