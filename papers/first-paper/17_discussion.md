@@ -12,7 +12,10 @@ We focus on the breeding season because the population is likely most vulnerable
 In Mexico, the foraging area within the Laysan albatross core area extends beyond the existing MPAs, which are primarily island-anchored.
 This coverage deficit agrees with what has been reported by @critchley2018marine for pelagic species.
 Currently, establishing and enforcing an MPA in offshore waters is hard.
-[[ R51 — "Currently, establishing and enforcing an MPA in offshore waters is hard" — Discuss why is it hard, has It been tried elsewhere, focused on which species or conservation goals, has it been successful? citations… ]]
+In the Atlantic, only nine MPAs cover 1.3% of the high seas, even though those waters are as important for highly mobile seabirds [@rouyer2026highly].
+Offshore protection crosses national boundaries and requires coordinated governance, which the BBNJ Agreement and regional conventions can strengthen [@rouyer2026highly].
+The NACES MPA, designated under the OSPAR Convention from tracking data for 21 seabird species, shows that international cooperation can protect a large pelagic area [@rouyer2026highly; @butchart2026extent].
+Even so, MPAs must be large, well managed, well resourced, and well enforced, and they cannot replace bycatch mitigation [@rouyer2026highly].
 
 In its unprotected foraging area, Laysan albatross faces potential threats.
 Commercial fisheries bycatch is the most significant at-sea threat to the species [@copello2014spatial].
