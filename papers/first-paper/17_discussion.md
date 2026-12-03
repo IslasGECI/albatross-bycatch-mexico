@@ -1,9 +1,8 @@
 # Discussion
 
-Laysan albatross make foraging trips that stretches over a wide area of the northeastern Pacific that incorporate long-distance foraging trips while breeding at Guadalupe, Clarion, and San Benedicto islands in Mexico, with some foraging trips reaching as far north as XXX.
+Laysan albatross make foraging trips that stretches over a wide area of the northeastern Pacific that incorporate long-distance foraging trips while breeding at Guadalupe, Clarion, and San Benedicto islands in Mexico, with some foraging trips reaching as far north as the Gulf of Alaska.
 Our results show that only {{overlap_index_percentage}} percent of the core area falls inside MPAs, which encompasses the breeding and foraging areas of the species.
 However, while these Mexican MPAs offer active conservation and protection to 100% of breeding areas of Laysan albatross, they do not protect the foraging area within the EEZ used by Laysan albatross, dropping to a mere XXX%.
-[[ R50 — "as far north as XXX" — el dato quedó como -------; falta el lugar ]]
 [[ R31 — "Laysan albatross make foraging trips..." — En el primer párrafo de la discusión recapitulamos los resultados relevantes, esto nos permite tener un guion para abordar cada uno a profundidad en la discusión. ]]
 [[ R32 — "only {{overlap_index_percentage}} percent of the core area falls inside MPAs" — Sí, pero por eso la confusión que yo tenía, es que todo es relativo y depende cómo se cuenta, por ejemplo, primero, el 40% del área cubierta para una especie altamente migratoria a mi se me hace muchísimo, pero el tema es que el enfoque no debería ser solo con las "core areas", sino separar, bueno sí, las core areas en donde las MPAs protegen pienso 100% de las "breeding areas" (palmadita a la CONANP), pero un qué será, menos del 5% de los foraging components, no? R35 añade: y si es 1% de los foraging components? ]]
 [[ R43 — "Table 5 and the 40% claim" — y luego con base en esto, viendo la tabla 5 no me cuadran para nada los números, porque el core area dentro del MPA no debería ser tan alto, al menos con base en la Fig. 4 se ve que ese valor debería ser mínimo, no casi el 50% como sugiere la tabla ]]
