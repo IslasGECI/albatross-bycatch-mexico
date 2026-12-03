@@ -34,10 +34,10 @@ Then the median across individuals is taken.
 | Guadalupe | 2024 | SPARN/DGVS/11027/24 |
 | Guadalupe | 2025 | SBRA/DGVS/07112/25 |
 | Guadalupe | 2026 | In progress |
-| San Benedicto | 2020 | XXX |
+| San Benedicto | 2020 | SGPA/DGVS/04050/20 |
 | Clarion | 2018 | SGPA/DGVS/003135/18 |
 | Clarion | 2019 | XXX |
-| Clarion | 2020 | XXX |
+| Clarion | 2020 | SGPA/DGVS/04050/20 |
 | Clarion | 2021 | SGPA/DGVS/06066/21 |
 | Clarion | 2022 | SGPA/DGVS/06066/22 |
 | Clarion | 2022 | SGPA/DGVS/03710/22 |
