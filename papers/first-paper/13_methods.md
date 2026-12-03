@@ -168,13 +168,11 @@ It indicates whether the areas identified as important for the sample are valid 
 It measures the inclusion of locations from the individuals not in the subsample.
 It also sets the threshold percentage of the population that we use to define the foraging component.
 
-<!-- M_core_area — Point: The foraging component and the breeding area together form the core area. -->
+<!-- M_core_area — Point: The core area combines the feeding and breeding habitats. -->
 The foraging component is the cells where the individual 50% UDs overlap enough to reach the threshold set by the representativeness assessment.
-We define the core area as the union of the foraging component and the breeding area, as the combination of these two areas would represent core components in the lifecycle of Laysan albatross.
-[[ R23 — "the core area as the union of the foraging component and the breeding area" — No entiendo por qué ésta sería la “core area", pensé que la "core area" es la que corresponde al 10% de la UD y que sería solo con base en los viajes, y no necesariamente con el traslape con este disco alrededor de la colonia? Incluso según lo que recuerdo y entiendo del tratamiento de los datos esos 60 km, que corresponden a ese disco de 60 km se eliminaron y no se consideran para el análisis, qué no? ]]
-[[ R24 — "the core area" — Creo que ya entendí, pero entonces falta una definición conceptual de la "core area", no una definición técnica, pues a lo que te refieres es que esta core area incorpora el área de relevancia para la anidación, es decir la colina y su zona inmediata (el disco de 60 km) y la zona de alimentación, lo cual tiene sentido, pero eso no está expresado aquí de manera clara, hay que integrarlo. ]]
-[[ R41 — "We define the core area as the union of the foraging component and the disk with a 60-km radius around each colony" — En los métodos dices: We define the core area as the union of the foraging component and the disk with a 60-km radius around each colony. Pero no entiendo porqué esta sería la “core area", no esta que corresponde al 10% de la UD sería solo con base en los viajes, y no necesariamente con el traslape con este disco alrededor de la colonia? ]]
-[[ R44 — "the core area definition" — Creo que ya al fin me cayó el 20, y creo que en general estoy de acuerdo con la idea, la vdd no recuerdo si lo platicamos antes,…pero entonces en los métodos hace falta una definición conceptual de lo que es una "core area”, ahorita slo está una definición técnica. Y bueno, el otro punto es que el enfoque inicial es identificar las zonas de alimentación, y esas en definitiva no caen dentro de las MPAs, entonces estas core areas siento que pueden dar un mensaje errónea, porque están “cargadas” dentro de las MPAs, pues son las zonas de crianza, no sé, me gustaría que lo platicáramos para estar en el mismo canal. Dejo mi comentario en el documento. ]]
+We excluded trips that stayed within the breeding area from the foraging analysis, but the core area still includes that area as breeding habitat.
+We define the core area as the union of the foraging component and the breeding area.
+These are the two areas the population needs during the breeding season.
 
 ### Overlap of core areas with MPAs
 
