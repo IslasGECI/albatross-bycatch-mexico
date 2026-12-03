@@ -57,11 +57,11 @@ The individuals were released at the same location immediately after the GPS dev
 No albatross were harmed during the study.
 
 <!-- M_deployment — Point: The recording interval balances detailed data against battery life across the season. -->
-The GPS loggers offer the accuracy and precision required [@soanes2013many; @clay2023adjustment; @hernandez2019sexual].
+The GPS loggers offer the accuracy and precision required to determine foraging areas, with positions within meters of the true location [@soanes2013many; @clay2023adjustment; @hernandez2019sexual; @burger2008perspectives].
+GLS loggers, by contrast, have a mean location error of 85 km or more, which is too coarse to determine foraging areas [@phillips2004accuracy].
 We programmed the GPS units to record a position every 10 minutes.
 This frequency is high enough to obtain representative data and to identify when an individual stops or reduces its speed.
 At the same time, this frequency is low enough for the GPS units to record several trips per season.
-[[ R17 — "The GPS loggers offer the accuracy and precision required" — more details please ]]
 
 <!-- M_deployment — Point: Guadalupe used a different device model in each period. -->
 On Guadalupe Island we used the following GPS devices.
