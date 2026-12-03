@@ -19,7 +19,9 @@ Guadalupe Island hosts the largest breeding colony of Laysan albatross in the ea
 According to unpublished authors' monitoring data, in 2025 the island had 4,390 breeding individuals.
 Guadalupe Island is an oceanic island of volcanic origin located 300 km west of the coast of Baja California.
 It measures 30 km from the southern end to the northern end and has an area of 244 km$^2$.
-[[ R48 — "Guadalupe Island" — Mencionar brevemente especies invasoras que le afectan, gatos? O si ya se controlaron también mencionarlo brevemente. ]]
+Guadalupe Island is affected by two invasive mammals: feral cat (_Felis catus_) and house mouse (_Mus musculus_) [@luna2011planning; @hernandez2014laysan].
+The albatross colony is protected from feral cat by an exclusion fence and a project is currently underway to eradicate the feral cat [@luna2011planning].
+The house mouse has not been shown to have an impact on the albatross colony.
 
 ### Clarion Island
 <!-- M_study_area — Point: Clarion holds the second largest colony in Mexico. -->
