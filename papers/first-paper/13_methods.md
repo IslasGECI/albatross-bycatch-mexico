@@ -151,15 +151,15 @@ We assessed the sample representativeness.
 We identified the foraging component used by a threshold percentage of the population.
 We defined the core area.
 Below, we describe these steps in more detail.
-[[ R18 — "We removed incomplete trips and trips that never reached beyond 60 km of the colony" — Rationale and citation backing up this action ]]
 [[ R19 — "We calculated the kernel density estimates for each individual..." — Esto es redundante con lo que se explica a mayor detalle en los párrafos siguientes, solo se menciona cada paso una vez, sino es confuso seguir el orden de acciones que se siguieron. ]]
 
 <!-- M_preparation — Point: Trips that return to the colony and leave the 60 km zone count as foraging. -->
 We transformed the GPS records to bring them into a single database.
 We split all tracks into single trips.
-We removed incomplete trips, which are those without a recorded return to the colony.
+We removed incomplete trips, which lack a recorded return to the colony, because a truncated path does not capture the full trip [@clay2023adjustment].
 Following @hernandez2019sexual, we removed trips that never reached beyond 60 km of the colony.
 We refer to this as the breeding area, thereafter, representing a disk with a 60-km radius around each colony.
+Trips within this disk are resident trips around the colony, so they do not describe at-sea foraging.
 We considered the remaining trips to be foraging trips.
 [[ R20 — "We transformed the GPS records..." — Creo que hay información de este párrafo que está repetida con el anterior, integrar en uno solo por favor ]]
 
