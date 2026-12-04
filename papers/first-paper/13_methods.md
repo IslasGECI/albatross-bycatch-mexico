@@ -90,7 +90,7 @@ Despite model changes, all devices have similar accuracy and were programmed wit
 We focused solely on albatross that nest on the Guadalupe, Clarion, and San Benedicto islands.
 We used a long time series spanning {{n_tracking_span_years}} years to identify the foraging area that persists across interannual variability.
 We have tracking data for {{n_tracking_seasons}} of the {{tracking_season_span}} seasons.
-While some inherent interannual variability could exist, we assumed that this dataset would be long enough to capture persistent movement patterns representative of the whole Laysan albatross population that nests in Mexico.
+We assumed that this dataset is long enough to capture persistent movement patterns representative of the whole Laysan albatross population that nests in Mexico.
 We grouped all {{n_tracking_seasons}} seasons without distinguishing between years.
 Because we tracked albatross only during the breeding season, which occurs in the same months each year, the years are comparable and can be pooled.
 
