@@ -4,12 +4,12 @@
 \FloatBarrier
 
 <!-- R_tracks — Point: Tagged individuals loop counterclockwise from each colony, and only San Benedicto stays inside the EEZ. -->
-The trajectories of Laysan albatross tagged at Guadalupe, Clarion, and San Benedicto islands follow a counterclockwise pattern, beginning and ending at the corresponding colony (Fig. \ref{fig-tracks}).
+The trajectories of Laysan albatross tagged at Guadalupe, Clarion, and San Benedicto follow a counterclockwise pattern, beginning and ending at the corresponding colony (Fig. \ref{fig-tracks}).
 For Guadalupe and Clarion Islands, the initial heading is toward the northeast, passing along the coast of Baja California.
 On their return journey, the trajectories move away from the coast toward international waters.
 Before returning to the island, some trajectories reach 165° W, up to the latitude of Vancouver Island.
 
-The trajectories of individuals from San Benedicto Island approach the coast of Baja California Sur and return to the island without leaving Mexico's EEZ (Fig. \ref{fig-tracks}).
+Individuals from San Benedicto Island approach the coast of Baja California Sur and return to the island without leaving Mexico's EEZ (Fig. \ref{fig-tracks}).
 Since the breeding colonies use different areas of the Mexican Pacific, we determined whether the analyzed sample adequately represents the population.
 
 ![
@@ -18,7 +18,8 @@ The blue line delimits Mexico's Exclusive Economic Zone, and green lines outline
 ](reports/figures/mexico_eez_bounding_box_zoom_out.png)
 
 <!-- R_representativeness — Point: The analyzed sample adequately represents the population, and the threshold defines the foraging area. -->
-The sample of {{n_analyzed_individuals}} individuals from the three colonies that likely use different areas of the Mexican Pacific has a representativeness of {{representativeness_percent}}%, and the threshold that defines the foraging area is {{foraging_component_threshold_percent}}% of the population (Fig. \ref{fig-representativeness}).
+The sample of {{n_analyzed_individuals}} individuals from the three colonies that likely use different areas of the Mexican Pacific has a representativeness of {{representativeness_percent}}%.
+The threshold that defines the foraging area is {{foraging_component_threshold_percent}}% of the population (Fig. \ref{fig-representativeness}).
 After this sample size, the inclusion rate curve flattens at the right, reaching a saturation point.
 This analysis suggests that our tracking sample adequately represents the foraging trip distribution of the Laysan albatross population from the three colonies during their breeding season.
 
