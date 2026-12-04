@@ -62,7 +62,7 @@
 ## README
 
 - [ ] Replace the `bycatch` reference in `README.md` with its Zenodo DOI once the package record exists.
-  Test: The bycatch entry in README.md carries a Zenodo DOI. Grep README.md for zenodo in that entry and find it.
+  Test: The Package record in README.md links to doi.org. Grep that record for doi.org and find it.
 
 ## Zenodo release: Academic record (native GitHub integration)
 
