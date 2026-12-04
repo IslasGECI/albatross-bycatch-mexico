@@ -14,8 +14,10 @@ This coverage deficit agrees with what has been reported by @critchley2018marine
 Currently, establishing and enforcing an MPA in offshore waters is hard.
 Only nine MPAs in the high seas protect 1.3% of the Atlantic, although those waters are as important as national waters for highly mobile seabirds [@rouyer2026highly].
 Offshore protection crosses national boundaries and requires coordinated governance, and clarifying responsibilities among countries and regional conventions would support implementation of the BBNJ Agreement [@rouyer2026highly].
-The NACES MPA was identified as a key biodiversity area from tracking data for 21 seabird species and designated under the OSPAR Convention in 2021 [@butchart2026extent].
+Mexico and the United States have both signed the BBNJ Agreement, which governs the high seas.
+In the North Atlantic, tracking data for 21 seabird species identified the NACES MPA as a key biodiversity area, which OSPAR designated in 2021 [@butchart2026extent].
 It shows that international cooperation can protect a large pelagic area [@rouyer2026highly; @butchart2026extent].
+OSPAR covers the North-East Atlantic, not the Pacific, so NACES is a precedent rather than a route for Mexico or the United States.
 Even so, MPAs must be large, well managed, well resourced, and well connected, and they cannot replace bycatch mitigation [@rouyer2026highly].
 
 In its unprotected foraging area, Laysan albatross faces potential threats.
