@@ -40,7 +40,7 @@ With the important areas identified, it is possible to compare them against the 
 In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto [@pitman2004population].
 All three islands are within protected areas, and their surrounding waters are MPAs [@castillo2026breeding; @mendez2022population].
 Guadalupe Island is part of the Guadalupe Island Biosphere Reserve, while Clarion and San Benedicto are part of the Revillagigedo National Park [@mendez2022population; @castillo2026breeding].
-While no fisheries are allowed within the latter, the waters within the former MPA are subject to commercial fishing.
+While no fisheries are allowed within the Revillagigedo National Park, the waters within the Guadalupe Island Biosphere Reserve are subject to commercial fishing.
 The fishing on Guadalupe Island is restricted to artisanal low impact fishing for abalone (_Haliotis_ spp.) using hookah diving and lobster (_Panulirus interruptus_) trapping.
 To our knowledge, no negative interaction has been reported between Guadalupe Island artisanal fishing and seabirds, although such bycatch is often unreported [@pott2017information; @pereira2025seasonal].
 
