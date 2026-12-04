@@ -4,15 +4,11 @@
 
 - [ ] Restore one point comment per Discussion paragraph — `17_discussion.md`.
   Test: Every paragraph in 17_discussion.md follows a point comment, and no marker remains.
-- [ ] Open the resolution paragraph with a flag sentence — `17_discussion.md`.
-  Test: The last paragraph of 17_discussion.md opens on a sentence that marks the resolution.
 
 ## Supplementary
 
 - [ ] Fill the permit table `XXX` — `19_supplementary.md`.
   Test: Every row of the permit table lists a permit number. Grep 19_supplementary.md for XXX and find none.
-- [ ] Fill the foraging-trip count `XXX` — `19_supplementary.md`.
-  Test: The supplementary text states the foraging-trip count as a number. Grep 19_supplementary.md for XXX and find none.
 - [ ] Add the trip-summary table to the supplementary: mean, standard deviation, minimum, quartiles, median, and maximum of duration, total distance, and maximum distance — `data/processed/trips_summary_all.csv`, `19_supplementary.md`.
   Test: 19_supplementary.md lists mean, standard deviation, minimum, quartiles, median, and maximum for the three variables over every foraging trip.
 
