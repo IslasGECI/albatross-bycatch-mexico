@@ -1,6 +1,7 @@
 # Discussion
 
 Laysan albatross breeding at Guadalupe, Clarion, and San Benedicto islands forage across the northeastern Pacific.
+[[ Schimel §17.1 — "Laysan albatross breeding at Guadalupe, Clarion, and San Benedicto islands forage across the northeastern Pacific." — the opening restates the Results instead of deriving from the last result, the MPA percentages; open on what the percentages mean ]]
 Some trips reach as far north as the Gulf of Alaska.
 Only {{foraging_component_inside_mpa_percentage}} percent of the foraging area falls inside MPAs.
 The core area's {{overlap_index_percentage}} percent is driven by the breeding area, of which {{breeding_area_inside_mpa_percentage}} percent is protected.
@@ -44,3 +45,4 @@ Bycatch mitigation can reduce seabird mortality to negligible levels where it is
 Pelagic longline fleets, however, often fall short of best practice, and independent monitoring is still limited [@clay2019comprehensive].
 The same coverage gap likely applies to other pelagic seabirds.
 The conservation question shifts from where to draw MPA boundaries to how the fisheries in those waters are managed.
+[[ Schimel §17.1 — "The conservation question shifts from where to draw MPA boundaries to how the fisheries in those waters are managed." — the section ends on a redirect and the conclusion is empty, so the opening question stays unresolved; close the arc ]]

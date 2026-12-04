@@ -64,3 +64,4 @@ During the brooding period, the main area was located to the southeast of the co
 We asked two questions: where is the Laysan albatross foraging area in the Mexican Pacific, and what proportion of it falls inside MPAs?
 Given that the MPAs were not designed with these foraging areas in mind, we hypothesize that this proportion will be low.
 To answer them, we delineate the foraging area from pooled GPS tracking and measure its overlap with the MPA layer.
+[[ Schimel §17.1 — "we delineate the foraging area from pooled GPS tracking and measure its overlap with the MPA layer" — the Results and Discussion report the core area, a term the Introduction never names; introduce it or align the promise ]]

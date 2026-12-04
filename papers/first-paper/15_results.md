@@ -5,6 +5,7 @@
 
 <!-- R_tracks — Point: Tagged individuals loop counterclockwise from each colony, and only San Benedicto stays inside the EEZ. -->
 The trajectories of Laysan albatross tagged at Guadalupe, Clarion, and San Benedicto follow a counterclockwise pattern, beginning and ending at the corresponding colony (Fig. \ref{fig-tracks}).
+[[ Schimel §17.1 — "The trajectories of Laysan albatross tagged at Guadalupe, Clarion, and San Benedicto follow a counterclockwise pattern" — the Results open on track geometry, while the Introduction asks where the foraging area lies and how much of it MPAs cover; tie the opening to that question ]]
 For Guadalupe and Clarion Islands, the initial heading is toward the northeast, passing along the coast of Baja California.
 On their return journey, the trajectories move away from the coast toward international waters.
 Before returning to the island, some trajectories reach 165° W, up to the latitude of Vancouver Island.
@@ -37,6 +38,7 @@ That utilization distribution also extends into the USA's EEZ.
 However, the area between Guadalupe Island and the coast of Baja California is the most used by the Laysan albatross.
 A second area of high use is northwest of Guadalupe Island, well within Mexico's EEZ (Fig. \ref{fig-heavy-use}).
 The foraging area is the cells inside Mexico's EEZ used by at least 10% of the population (Fig. \ref{fig-foraging-component}).
+[[ Schimel §17.1 — "used by at least 10% of the population" — the threshold appears as {{foraging_component_threshold_percent}}% above, so a fixed 10 here conflicts when the artifact changes; use the placeholder or confirm the value ]]
 
 ![
 Number of tracked Laysan albatross (_Phoebastria immutabilis_) individuals (n = {{n_analyzed_individuals}}) whose 50% utilization distribution covers each grid cell (range {{n_individuals_per_cell_min}}–{{n_individuals_per_cell_max}})\label{fig-heavy-use}.
