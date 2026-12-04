@@ -21,7 +21,7 @@ The Laysan albatross (_Phoebastria immutabilis_) is a large seabird with a wides
 It remains on the open ocean most of its life, returning to land only to breed [@pitman2004population].
 Albatrosses are renowned for long-distance trips that can span thousands of kilometers [@jouventin1990satellite].
 During the breeding season, Laysan albatross nest on islands where males and females take turns taking care of their nests.
-Some of their colonies are within protected areas where strict conservation measures are implemented (e.g. low ecotourism is allowed, invasive species removal, etc.).
+Some of their colonies are within protected areas where strict conservation measures are implemented (e.g. low-impact ecotourism is allowed, invasive species removal, etc.).
 Once they venture into the open ocean, it is likely that a large portion of their travels falls outside protected areas [@croxall2005global].
 The Laysan albatross depends on the success of these trips to ensure the survival of the next generation.
 Understanding where they are traveling to and identifying the critical grounds they use, such as feeding and resting areas, during these trips is warranted.
