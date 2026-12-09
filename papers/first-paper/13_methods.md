@@ -49,7 +49,7 @@ The colony holds fewer than 80 breeding individuals.
 Reproductive success for Laysan albatross is close to 0%.
 [[ MSE42 · conflict — "San Benedicto Island is also part of the Revillagigedo Archipelago and shares the same tropical climate." — reviewer proposed: "San Benedicto is located 600 km off the coast of Colima, Mexico, and has a tropical climate. This small island covers 10 km2 and measures 4.8 km from north to south. The Laysan Albatross colony on the island consists of fewer than 80 breeding individuals, and its reproductive success is close to 0%. Crabs have been found to feed on Laysan Albatross chicks, while nests have been found buried in ash. The colony holds fewer than 80 breeding individuals." ]]
 [[ MSE43 · superseded — "San Benedicto Island is also part of the Revillagigedo Archipelago and shares the same tropical climate." — Please cite. ]]
-[[ MSE44 · orphaned — "Below we describe the three islands where the colonies breed." — Part of the justification for your study has to do with the threats facing albatross. It would be helpful to indicate if any of these threats are present in or around the three islands in their corresponding descriptions. I would put this information in a new paragraph. ]]
+[[ MSE44 — Part of the justification for your study has to do with the threats facing albatross. It would be helpful to indicate if any of these threats are present in or around the three islands in their corresponding descriptions. I would put this information in a new paragraph. ]]
 
 ## GPS deployment
 

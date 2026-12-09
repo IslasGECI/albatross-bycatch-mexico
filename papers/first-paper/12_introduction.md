@@ -61,7 +61,6 @@ Guadalupe Island is part of the Guadalupe Island Biosphere Reserve, while Clario
 While no fisheries are allowed within the Revillagigedo National Park, the waters within the Guadalupe Island Biosphere Reserve are subject to commercial fishing.
 The fishing on Guadalupe Island is restricted to artisanal low impact fishing for abalone (_Haliotis_ spp.) using hookah diving and lobster (_Panulirus interruptus_) trapping.
 To our knowledge, no negative interaction has been reported between Guadalupe Island artisanal fishing and seabirds, although such bycatch is often unreported [@pott2017information; @pereira2025seasonal].
-[[ MSE19 — "In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto." — Generally, common bird names are capitalized. Guidelines for English Bird Names - American Ornithological Society ]]
 [[ MSE20 — "In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto." — Please see the previous comments about the distinction between MPAs and protected areas. These must be defined for the reader prior to mentioning them here. ]]
 [[ MSE21 — "In Mexico, the Laysan albatross nests on the islands of Guadalupe, Clarion, and San Benedicto." — The information here is contradictory, even though one is a specific example and one is a general statement. The reader needs more information on MPAs and protected areas to understand these distinctions. ]]
 
@@ -90,10 +89,8 @@ During the brooding period, the main area was located to the southeast of the co
 [[ MSE29 · superseded — "[12) identified areas based on a 5-year time series from the colony on Guadalupe Island." — What is this? This has to be introduced before being mentioned. Why is this important? ]]
 
 <!-- I_question — Point: We ask where the foraging area lies and how much of it MPAs cover, expecting limited coverage. -->
-We asked two questions: where is the Laysan albatross foraging area in the Mexican Pacific, and what proportion of it falls inside MPAs?
-Given that the MPAs were not designed with these foraging areas in mind, we hypothesize that this proportion will be low.
-To answer them, we delineate the foraging area from pooled GPS tracking and measure its overlap with the MPA layer.
-[[ MSE30 · conflict — "We asked two questions: where is the Laysan albatross foraging area in the Mexican Pacific, and what proportion of it falls inside MPAs?" — reviewer proposed: "The objectives of this study were to (1) identify core areas used by Laysan Albatross located in the Mexican Pacific and (2) quantify the proportion of these areas located within MPA boundaries? Given that the existing MPAs were not designed with these core areas in mind, we hypothesized that this proportion will be low. To address these objectives, we delineated core areas using pooled GPS tracking data and quantified their spatial overlap with existing MPAs." ]]
-[[ MSE31 · superseded — "We ask two questions: where is the Laysan albatross core area in the Mexican Pacific, and what proportion of it falls inside MPAs?" — This is very vague. Please be more specific. ]]
+The objectives of this study were to (1) identify foraging areas used by Laysan albatross located in the Mexican Pacific and (2) quantify the proportion of these areas located within MPA boundaries.
+Given that the existing MPAs were not designed with these core areas in mind, we hypothesized that this proportion will be low.
+To address these objectives, we delineated core areas using pooled GPS tracking data and quantified their spatial overlap with existing MPAs.
 [[ MSE32 · superseded — "We ask two questions: where is the Laysan albatross core area in the Mexican Pacific, and what proportion of it falls inside MPAs?" — The final sentence(s) of the last paragraph should clearly state the importance of your study and the potential applications of its results. ]]
 
