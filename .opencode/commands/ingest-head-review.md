@@ -1,8 +1,8 @@
 ---
-description: Ingest a co-author's review, applying every change and itemizing every comment as an annotation.
+description: Ingest a co-author's review of the current sources, applying every change and itemizing every comment as an annotation.
 ---
 
-# Ingest Review
+# Ingest Head Review
 
 Read one co-author's review and fold it into the manuscript sources: apply every change the
 reviewer made, and turn every comment, observation, and question into an item you can walk.
@@ -15,6 +15,9 @@ or rephrase prose: the reviewer's words are transcribed, not rewritten.
 One review round, one manuscript. The durable result is edits to `papers/<manuscript>/1?_*.md`
 or `2?_*.md`, plus `[[ ... ]]` annotations and, only as a last resort, items in `TODO.md`.
 Never edit `reports/*`, `papers/*.mustache`, `references.bib`, or `OUTLINE.md`.
+
+A review made against an earlier commit is not this command's input: use
+`ingest-late-review`, which merges it onto the current sources.
 
 ## Inputs
 
@@ -33,7 +36,7 @@ and a clean start makes every write reversible. Never stage or commit.
 
 ## Baseline
 
-Unzip the review under `/tmp/opencode/ingest-review/` and read `word/document.xml` and
+Unzip the review under `/tmp/opencode/ingest-head-review/` and read `word/document.xml` and
 `word/comments.xml`. Render the current sources to a temporary base DOCX with the pandoc flags
 the `reports/<name>.docx` rule in the `Makefile` uses. Both texts must come from the same
 pipeline, so citations, references, and figure text match and can anchor the mapping.

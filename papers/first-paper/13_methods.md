@@ -9,9 +9,10 @@ Specifically, during its breeding season, we assessed whether Mexico's MPAs enco
 The MPAs of interest for this study were the marine components of three protected natural areas.
 Guadalupe Island Biosphere Reserve and Revillagigedo National Park hosted the three albatross colonies.
 The Pacific Islands of the Baja California Peninsula Biosphere Reserve lay along the foraging paths used by the albatross during its breeding season.
-
-<!-- M_study_area — Point: The three colonies are described next. -->
-Below we describe the three islands where the colonies breed.
+[[ MSE33 · conflict — "We studied the foraging area used by Laysan albatross within Mexico's Exclusive Economic Zone (EEZ)." — reviewer proposed: "The study area encompassed the marine components of three protected natural areas: one on Guadalupe Island, within the Gudalupe Island Biosphere Reserve, and one on Clarión Island and another on San Benedicto, both within the Revillagigedo National Park. During its breeding season, Laysan Albatross foraging routes also extended into the Pacific Islands of the Baja California Peninsula Biosphere Reserve." ]]
+[[ MSE34 · superseded — "We studied the core areas used by Laysan albatross within Mexico's Exclusive Economic Zone (EEZ)." — I suggest you include lat and long for each island. I would also include it for the study area as a whole, based on the info in Figure 4, even though your tracking data extends far beyond the area shown in that figure. ]]
+[[ MSE35 · superseded — "We studied the core areas used by Laysan albatross within Mexico's Exclusive Economic Zone (EEZ)." — The first two sentences contained information that you have already given to the reader. This subsection deals with the study area, so you do not have to repeat that information. ]]
+[[ MSE36 · superseded — "We studied the core areas used by Laysan albatross within Mexico's Exclusive Economic Zone (EEZ)." — You mentioned MPAs, but it is not clear if you are actually referring to MPAs or some other protection unit. ]]
 
 ### Guadalupe Island
 <!-- M_study_area — Point: Guadalupe hosts the largest colony in the eastern Pacific. -->
@@ -22,6 +23,8 @@ It measures 30 km from the southern end to the northern end and has an area of 2
 Guadalupe Island is affected by two invasive mammals: feral cat (_Felis catus_) and house mouse (_Mus musculus_) [@luna2011planning; @hernandez2014laysan].
 The albatross colony is protected from feral cat by an exclusion fence and a project is currently underway to eradicate the feral cat [@luna2011planning].
 The house mouse has not been shown to have an impact on the albatross colony.
+[[ MSE37 · conflict — "Guadalupe Island hosts the largest breeding colony of Laysan albatross in the eastern Pacific." — reviewer proposed: "Guadalupe Island is an island of volcanic origin located 300 km off the western coast of Baja California. The island extends 30 km from north to south and covers 244 km2. Notably, Guadalupe Island hosts the largest breeding colony of Laysan Albatross in the eastern Pacific [12). According to monitoring data, 4,390 breeding individuals were present on the island on 2025 (Name et al., unpublished data)." ]]
+[[ MSE38 · superseded — "Guadalupe Island hosts the largest breeding colony of Laysan albatross in the eastern Pacific." — Please specify who controls the data. ]]
 
 ### Clarion Island
 <!-- M_study_area — Point: Clarion holds the second largest colony in Mexico. -->
@@ -32,6 +35,9 @@ While considerably smaller, it has the second largest Laysan albatross colony in
 On Clarion Island, common raven (_Corvus corax_) and Clarion Island whip snake (_Masticophis anthonyi_) prey on Laysan albatross eggs and newly hatched chicks.
 The colony failed to produce any chicks between 2016 and 2023 [@castillo2026breeding].
 The colony held about 100 breeding individuals in 2021/22 [@castillo2026breeding].
+[[ MSE39 · conflict — "Clarion Island is part of the Revillagigedo Archipelago, located 1,200 km south of Guadalupe Island, already having a tropical climate." — reviewer proposed: "Clarion is located 700 km of the coast of Colima, Mexico, and has a tropical climate. It has a tropical climate. The island measures 8.6 km from east to west and covers 19.8 km2. Clarion Island hosts the second largest Laysan Albatross colony in Mexico. However, the colony failed to produce any chicks between 2016 and 2023, despite having ~100 breeding individuals during 2021–2022 [10). In addition, crows and snakes have been found to prey on Laysan Albatross eggs and newly hatched chicks." ]]
+[[ MSE40 · superseded — "Clarion Island is part of the Revillagigedo Archipelago. Clarion is located 700 km from the Mexican mainland." — Please cite ]]
+[[ MSE41 · superseded — "Clarion Island is part of the Revillagigedo Archipelago. Clarion is located 700 km from the Mexican mainland." — Please cite ]]
 
 ### San Benedicto
 <!-- M_study_area — Point: Reproductive success on San Benedicto is close to zero. -->
@@ -41,6 +47,9 @@ It measures 4.8 km from the northern end to the southern end, being the smallest
 On San Benedicto Island, crabs feed on the chicks, and nests can be buried in ash.
 The colony holds fewer than 80 breeding individuals.
 Reproductive success for Laysan albatross is close to 0%.
+[[ MSE42 · conflict — "San Benedicto Island is also part of the Revillagigedo Archipelago and shares the same tropical climate." — reviewer proposed: "San Benedicto is located 600 km off the coast of Colima, Mexico, and has a tropical climate. This small island covers 10 km2 and measures 4.8 km from north to south. The Laysan Albatross colony on the island consists of fewer than 80 breeding individuals, and its reproductive success is close to 0%. Crabs have been found to feed on Laysan Albatross chicks, while nests have been found buried in ash. The colony holds fewer than 80 breeding individuals." ]]
+[[ MSE43 · superseded — "San Benedicto Island is also part of the Revillagigedo Archipelago and shares the same tropical climate." — Please cite. ]]
+[[ MSE44 — Part of the justification for your study has to do with the threats facing albatross. It would be helpful to indicate if any of these threats are present in or around the three islands in their corresponding descriptions. I would put this information in a new paragraph. ]]
 
 ## GPS deployment
 
@@ -100,7 +109,7 @@ We tagged {{n_tagged_individuals}} total individuals across the three colonies (
 We tagged more individuals at the largest colony, Guadalupe Island (Table \ref{table-guadalupe}).
 We tagged fewer individuals at Clarion (Table \ref{table-clarion}) and San Benedicto (Table \ref{table-san-benedicto}), according to the available resources.
 
-Table: Deployment window, tagged individuals, and trips for Laysan albatross, {{tracking_season_span}}\label{table-deployment}.
+Table: Deployment window, tagged individuals, and trips for Laysan albatross (_Phoebastria immutabilis_), {{tracking_season_span}}\label{table-deployment}.
 
 | Colony | Start date | End date | Tagged individuals | Trips |
 |------------------|--------------|--------------|------------------------|--------|
@@ -109,7 +118,7 @@ Table: Deployment window, tagged individuals, and trips for Laysan albatross, {{
 | San Benedicto | {{ san_benedicto_min_date }} | {{ san_benedicto_max_date }} | {{ san_benedicto_n_tagged }} | {{ san_benedicto_n_trips }} |
 | TOTAL | | | {{n_tagged_individuals}} | {{n_trips_total}} |
 
-Table: Breeding season, deployment window, tagged individuals, and trips for Laysan albatross at Guadalupe Island.
+Table: Breeding season, deployment window, tagged individuals, and trips for Laysan albatross (_Phoebastria immutabilis_) at Guadalupe Island.
 A season without tracking data shows a dash for the dates and zero for the counts\label{table-guadalupe}.
 
 | Season | Start date | End date | Tagged individuals | Trips |
@@ -118,7 +127,7 @@ A season without tracking data shows a dash for the dates and zero for the count
 | {{season}} | {{start}} | {{end}} | {{n_tagged}} | {{n_trips}} |
 {{/guadalupe_seasons}}
 
-Table: Breeding season, deployment window, tagged individuals, and trips for Laysan albatross at Clarion Island\label{table-clarion}.
+Table: Breeding season, deployment window, tagged individuals, and trips for Laysan albatross (_Phoebastria immutabilis_) at Clarion Island\label{table-clarion}.
 
 | Season | Start date | End date | Tagged individuals | Trips |
 |------------------|--------------|--------------|------------------------|--------|
@@ -126,7 +135,7 @@ Table: Breeding season, deployment window, tagged individuals, and trips for Lay
 | {{season}} | {{start}} | {{end}} | {{n_tagged}} | {{n_trips}} |
 {{/clarion_seasons}}
 
-Table: Breeding season, deployment window, tagged individuals, and trips for Laysan albatross at San Benedicto Island\label{table-san-benedicto}.
+Table: Breeding season, deployment window, tagged individuals, and trips for Laysan albatross (_Phoebastria immutabilis_) at San Benedicto Island\label{table-san-benedicto}.
 
 | Season | Start date | End date | Tagged individuals | Trips |
 |------------------|--------------|--------------|------------------------|--------|
