@@ -193,4 +193,5 @@ We followed all necessary ethical guidelines ensuring the welfare of the seabird
 We also had all the permits required by the Mexican government.
 Permits came from the Ministry of the Interior, the Ministry of Environment and Natural Resources, and the National Commission for Protected Natural Areas.
 A complete list of permits by island and year is available in the Supplementary Information.
+[[ R1 — "Ethical considerations" — A menos que la revista en que decidamos someter tenga esta sección dejarlo así, que generalmente es hasta antes de las referencias, junto a los agradecimientos, pero sino la tiene entonces considero que es mejor mover esta mención justo después de donde se dice que ningún albatros fue lesionado en este estudio, en "GPS deployment". ]]
 
