@@ -25,6 +25,8 @@
 
 - [ ] Compare the Global Fishing Watch classification algorithm with the TDA-based classification proposed for the third paper — `papers/third-paper/`, `references.bib`.
   Test: `papers/third-paper/` contains a comparison of both classification algorithms and names where their classifications differ.
+- [ ] Plot the frequency distribution of the distance a Laysan albatross can fly in 10 minutes from the GPS tracking data — `data/raw/gps-albatros-guadalupe.csv`, `data/raw/gps-albatros-clarion.csv`, `data/raw/gps-albatros-san-benedicto.csv`.
+  Test: A script reads the three GPS CSVs and writes `reports/figures/flight_distance_10_min_histogram.png` with the distance classes and frequencies.
 
 # Presentation
 
