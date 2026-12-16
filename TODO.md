@@ -18,6 +18,8 @@
   Test: The file src/plot_gfw_apparent_fishing_effort_hotspot_binary.R exists. A paper cites the map it writes.
 - [ ] Exclude fishing-gear records outside the Laysan albatross breeding season from the second-paper analysis — `src/create_vessel_joined.R`, `src/remove_gulf_of_california_from_longline_events.R`, `src/remove_gulf_of_california_from_gfw_fishing_effort.R`, `papers/second-paper/23_methods.md`.
   Test: The three filtering scripts restrict VMS and GFW records to the same breeding-season month window, and `papers/second-paper/23_methods.md` states that window.
+- [ ] Run per-year temporal analysis only for years whose trip sample size is sufficient, and otherwise state that the second paper is spatial only — `data/processed/trips_summary_all.csv`, `papers/second-paper/23_methods.md`.
+  Test: `papers/second-paper/23_methods.md` states the trip sample-size threshold and the years included in per-year analysis, or states that no per-year analysis runs; no per-year analysis includes a year below the threshold.
 
 # Third paper
 
