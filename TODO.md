@@ -23,7 +23,8 @@
 
 # Third paper
 
-- (Empty: no tasks yet)
+- [ ] Compare the Global Fishing Watch classification algorithm with the TDA-based classification proposed for the third paper — `papers/third-paper/`, `references.bib`.
+  Test: `papers/third-paper/` contains a comparison of both classification algorithms and names where their classifications differ.
 
 # Presentation
 
