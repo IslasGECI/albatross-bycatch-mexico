@@ -16,6 +16,8 @@
 
 - [ ] Create the binary hot-spot map script `src/plot_gfw_apparent_fishing_effort_hotspot_binary.R` (not started)
   Test: The file src/plot_gfw_apparent_fishing_effort_hotspot_binary.R exists. A paper cites the map it writes.
+- [ ] Exclude fishing-gear records outside the Laysan albatross breeding season from the second-paper analysis — `src/create_vessel_joined.R`, `src/remove_gulf_of_california_from_longline_events.R`, `src/remove_gulf_of_california_from_gfw_fishing_effort.R`, `papers/second-paper/23_methods.md`.
+  Test: The three filtering scripts restrict VMS and GFW records to the same breeding-season month window, and `papers/second-paper/23_methods.md` states that window.
 
 # Third paper
 
