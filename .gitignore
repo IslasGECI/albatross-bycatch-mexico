@@ -1,6 +1,7 @@
 *.docx
 *.mustache
 *.pdf
+*.pptx
 data/
 gfw-*.txt
 references/
