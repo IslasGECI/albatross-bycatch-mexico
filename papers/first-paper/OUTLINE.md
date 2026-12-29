@@ -1,6 +1,7 @@
 # STORY
 
 - Audience — specialist conservation/ornithology journal (e.g., Biological Conservation, Marine Ecology Progress Series, Bird Conservation International); readers are patient.
+- Target journal — Biological Conservation.
 - Story shape — OCAR
 - Hourglass — Opening wide on the global pelagic gap; resolving into the lesson that island-anchored protection misses the offshore foraging area. D_contribution repays the opening.
 - OPENING — Seabirds are among the most threatened groups of birds, and the tool for protecting them at sea is anchored to land, so pelagic species are missed.
@@ -28,6 +29,7 @@ Question: How were the data obtained and analyzed, and how is the overlap measur
 
 - M_study_area — Job: Set the spatial frame and introduce the three colonies; Question: Where does the study take place, and what shapes the foraging?; Arc: opening
 - M_deployment — Job: Describe how devices were deployed, recovered, and configured; Question: How did we obtain the tracks?; Arc: development
+- M_ethics — Job: State the handling standards and the permits; Question: Was the work authorized and did it avoid harm?; Arc: development
 - M_tracking — Job: Describe the individuals, seasons, and trips behind the analysis, and why seasons pool; Question: What data entered the analysis?; Arc: development
 - M_overview — Job: Explain why the analysis follows one open package and preview its steps; Question: Why this workflow?; Arc: development
 - M_preparation — Job: Describe how records became foraging trips; Question: Which trips count as foraging?; Arc: development
@@ -35,7 +37,6 @@ Question: How were the data obtained and analyzed, and how is the overlap measur
 - M_representativeness — Job: Describe the test that the sample stands for the population and the threshold it sets; Question: Does the sample represent the population?; Arc: development
 - M_core_area — Job: Define the foraging area and the core area; Question: What counts as the core area?; Arc: development
 - M_overlap_index — Job: Define the index that measures overlap with MPAs; Question: How is overlap measured?; Arc: resolution
-- M_ethics — Job: State the handling standards and the permits; Question: Was the work authorized and did it avoid harm?; Arc: development
 
 ## RESULTS — Action
 

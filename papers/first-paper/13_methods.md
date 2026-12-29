@@ -65,6 +65,14 @@ We attached the GPS loggers using Tesa tape (#4651, Tesa AG, Hamburg, Germany), 
 The individuals were released at the same location immediately after the GPS device was attached or removed.
 No albatross were harmed during the study.
 
+### Ethics statement
+
+<!-- M_ethics — Point: The study followed ethical guidelines and held the required permits. -->
+We followed all necessary ethical guidelines ensuring the welfare of the seabirds during their handling.
+We also had all the permits required by the Mexican government.
+Permits came from the Ministry of the Interior, the Ministry of Environment and Natural Resources, and the National Commission for Protected Natural Areas.
+A complete list of permits by island and year is available in the Supplementary Information.
+
 <!-- M_deployment — Point: The recording interval balances detailed data against battery life across the season. -->
 The GPS loggers offer the accuracy and precision required to determine foraging areas, with positions within meters of the true location [@soanes2013many; @clay2023adjustment; @hernandez2019sexual; @burger2008perspectives].
 GLS loggers, by contrast, have a mean location error of 85 km or more, which is too coarse to determine foraging areas [@phillips2004accuracy].
@@ -194,13 +202,4 @@ In our case, $A_i$ is the core-area size, and $A_{i,j}$ is the size of the core 
 We also applied the index to the foraging area and the breeding area separately.
 A value of 1 indicates that the core area is entirely inside MPAs, while a value of 0 indicates that it is outside.
 This index tells us what fraction of Laysan albatross core areas is inside MPAs.
-
-## Ethical considerations
-
-<!-- M_ethics — Point: The study followed ethical guidelines and held the required permits. -->
-We followed all necessary ethical guidelines ensuring the welfare of the seabirds during their handling.
-We also had all the permits required by the Mexican government.
-Permits came from the Ministry of the Interior, the Ministry of Environment and Natural Resources, and the National Commission for Protected Natural Areas.
-A complete list of permits by island and year is available in the Supplementary Information.
-[[ R1 — "Ethical considerations" — A menos que la revista en que decidamos someter tenga esta sección dejarlo así, que generalmente es hasta antes de las referencias, junto a los agradecimientos, pero sino la tiene entonces considero que es mejor mover esta mención justo después de donde se dice que ningún albatros fue lesionado en este estudio, en "GPS deployment". ]]
 
