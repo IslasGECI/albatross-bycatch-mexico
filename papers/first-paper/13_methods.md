@@ -73,6 +73,8 @@ We also had all the permits required by the Mexican government.
 Permits came from the Ministry of the Interior, the Ministry of Environment and Natural Resources, and the National Commission for Protected Natural Areas.
 A complete list of permits by island and year is available in the Supplementary Information.
 
+### GPS loggers
+
 <!-- M_deployment — Point: The recording interval balances detailed data against battery life across the season. -->
 The GPS loggers offer the accuracy and precision required to determine foraging areas, with positions within meters of the true location [@soanes2013many; @clay2023adjustment; @hernandez2019sexual; @burger2008perspectives].
 GLS loggers, by contrast, have a mean location error of 85 km or more, which is too coarse to determine foraging areas [@phillips2004accuracy].
