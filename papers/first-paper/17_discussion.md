@@ -2,10 +2,9 @@
 
 This study extends on previous reports on the ecology of breeding Laysan albatross from colonies in the Mexican Pacific.
 We found that Laysan albatross breeding at Guadalupe, Clarion, and San Benedicto islands forage across the northeastern Pacific.
-Some of their foraging trips reach as far north as the Gulf of Alaska, a XXX Km round trip.
+Some of their foraging trips reach as far north as the Gulf of Alaska, a {{longest_trip_distance_km}} km round trip lasting {{longest_trip_duration_days}} days.
 Our finding that {{overlap_index_percentage}} percent of the core area falls within MPAs is driven by the breeding area, of which {{breeding_area_inside_mpa_percentage}} percent is protected.
 However, our results show that only {{foraging_component_inside_mpa_percentage}} percent of the foraging area of Laysan albatross falls inside MPAs, which should raise conservation and management concerns beyond the effectiveness of MPAs for this species.
-[[ R2 — "a xxxxxx Km round trip" — Este es un "fun/interesting result" que puede hacer tu paper aún más citable. ]]
 
 The data analyzed cover only the breeding season, so our conclusions apply only to that period.
 During the rest of the year, the birds leave the colonies and may use areas this analysis does not cover.

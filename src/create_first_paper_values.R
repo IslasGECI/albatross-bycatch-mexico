@@ -4,12 +4,14 @@
 # Contexto (Por qué):
 # El manuscrito del primer artículo necesita las fechas de inicio y fin del
 # rastreo GPS, el número total de individuos y el número de viajes completos
-# para cada colonia. Centralizar estos valores en un archivo JSON evita
+# para cada colonia, además de la distancia y la duración del viaje más largo.
+# Centralizar estos valores en un archivo JSON evita
 # discrepancias entre el texto del artículo y los datos fuente.
 #
 # Descripción (Qué / Cómo):
 # Lee los CSV de GPS de las tres colonias, deriva fechas y temporadas y cuenta
-# individuos y viajes. Lee las superficies KDE, la evaluación de
+# individuos y viajes. Lee el resumen combinado de viajes para extraer la
+# distancia y la duración del viaje completo de mayor distancia. Lee las superficies KDE, la evaluación de
 # representatividad, la rejilla de uso, el área núcleo y el umbral para extraer
 # analizados, representatividad, la escala, rango por celda, medidas de la rejilla, las
 # seis áreas y el umbral. Formatea las áreas, convierte el lado y el área de
@@ -23,6 +25,7 @@
 # data/processed/trips_summary_guadalupe.csv
 # data/processed/trips_summary_clarion.csv
 # data/processed/trips_summary_san_benedicto.csv
+# data/processed/trips_summary_all.csv
 # data/processed/individual_kde_all.rds
 # data/processed/representative_assessment_all.rds
 # data/processed/ud_in_grid.gpkg (capa: "ud_in_grid")
@@ -68,6 +71,8 @@ input_guadalupe_trips_path <- "data/processed/trips_summary_guadalupe.csv"
 input_clarion_trips_path <- "data/processed/trips_summary_clarion.csv"
 # Ruta del archivo CSV con el resumen de viajes de la colonia San Benedicto
 input_san_benedicto_trips_path <- "data/processed/trips_summary_san_benedicto.csv"
+# Ruta del archivo CSV combinado con el resumen de viajes de las tres colonias
+input_all_trips_path <- "data/processed/trips_summary_all.csv"
 # Ruta del archivo RDS con las superficies KDE de los individuos analizados
 input_kernel_density_estimation_path <- "data/processed/individual_kde_all.rds"
 # Ruta del archivo RDS con la evaluación de representatividad de la muestra
@@ -121,6 +126,12 @@ clarion_trips <- read_csv(
 # Carga el resumen de viajes de San Benedicto para identificar los viajes completos
 san_benedicto_trips <- read_csv(
   input_san_benedicto_trips_path,
+  show_col_types = FALSE
+)
+# Carga el resumen combinado de viajes de las tres colonias para obtener el
+# viaje completo de mayor distancia y su duración
+all_trips <- read_csv(
+  input_all_trips_path,
   show_col_types = FALSE
 )
 # Carga el objeto con las superficies KDE para contar los individuos que
@@ -270,6 +281,20 @@ clarion_n_trips <- clarion_trips |>
 san_benedicto_n_trips <- san_benedicto_trips |>
   filter(complete == "complete trip") |>
   nrow()
+
+# Ordena los viajes completos de mayor a menor distancia y conserva el primero
+longest_trip <- all_trips |>
+  filter(complete == "complete trip") |>
+  arrange(desc(total_dist)) |>
+  slice(1)
+# Formatea la distancia del viaje más largo en kilómetros con separador de miles
+longest_trip_distance_km <- longest_trip$total_dist |>
+  round() |>
+  format(big.mark = ",", trim = TRUE, scientific = FALSE)
+# Convierte la duración del viaje más largo a días y la redondea
+longest_trip_duration_days <- (longest_trip$duration / 24) |>
+  round() |>
+  as.integer()
 
 # ==== PROCESAMIENTO DE TEMPORADAS ====
 # Prepara los registros de Guadalupe para agruparlos por temporada de
@@ -552,6 +577,8 @@ methods_list <- list(
   n_tracking_span_years = n_tracking_span_years,
   tracking_season_span = tracking_season_span,
   n_trips_total = n_trips_total,
+  longest_trip_distance_km = longest_trip_distance_km,
+  longest_trip_duration_days = longest_trip_duration_days,
   guadalupe_n_tagged = guadalupe_n_tagged,
   guadalupe_n_trips = guadalupe_n_trips,
   guadalupe_min_date = guadalupe_min_date,
